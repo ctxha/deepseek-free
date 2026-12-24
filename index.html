@@ -8,29 +8,30 @@
   <meta property="og:title" content="DeepSeek - 探索未至之境" />
   <meta property="og:description" content="你好，让我们开始聊天吧" />
   <meta property="og:type" content="website" />
-  <!-- Custom playful blue chubby fish-cat mascot favicon (distinct from whale logo) -->
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath d='M48 22c-3.8-8.8-12.6-14-22-12.5-7.6 1.2-13.8 6.4-16.4 13.4-2.5-.8-5.4-2.7-7.1-5.2-.6-.9-2-.4-1.9.7.3 4.8 2.2 9.4 5.7 12.6-3.3 3-5.1 7.4-5.4 12-.1 1.1 1.3 1.6 2 .7 1.9-2.5 4.9-4.3 7.8-4.9 3.6 7.4 11.4 12.2 20.3 12.2 12.4 0 22.5-9.2 23.6-21.1.4-4.1-.5-8-2.4-11.3l3.1-4.8c.7-1.1-.4-2.4-1.6-1.9l-5.7 2.1z' fill='%234d6bfe'/%3E%3Ccircle cx='39.5' cy='27.5' r='3.2' fill='%23ffffff'/%3E%3Ccircle cx='40.6' cy='27.5' r='1.4' fill='%231e3a8a'/%3E%3Cpath d='M33 36.5c3 2.4 7.5 2.4 10.5 0' fill='none' stroke='%23ffffff' stroke-width='2.6' stroke-linecap='round'/%3E%3Cpath d='M25 22.5c2.2-3.5 6.8-5.4 11.2-4.6' fill='none' stroke='%2393b0ff' stroke-width='2.4' stroke-linecap='round'/%3E%3C/svg%3E" />
+  <!-- Sleek DeepSeek-style blue whale favicon with subtle deadpan half-lidded eye -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none'%3E%3Cpath d='M59.2 16.9c-2.8-1-6.5-.3-9.1 1.8.4-3-.5-6.6-2.9-9-.8-.8-2.1-.3-2.1.8 0 3.9-1.5 7.6-4.4 10.2-2.6 2.4-6 3.7-9.7 3.5-3.3-.2-6-1.8-8.6-3.8-3.1-2.4-7-4.1-11.3-3.6-6.9.8-11.8 7.1-11 14.5.9 9.5 8.8 18.2 19.7 20.6 11.1 2.5 23.1-1.3 29.4-10.7 3.9-5.8 5-12.7 4.2-19.3 1.8-2 4-3.1 6.1-3.3 1-.1 1.2-1.4-.3-1.7z' fill='%234D6BFE'/%3E%3Cpath d='M7.4 36.2c4.9 2.3 11 2 16-.6 2.1-1.1 4.1-2.5 6.4-2.2 1.9.3 3.2 1.8 2.8 3.7-.6 3-3.1 5.9-6.9 7.6 5.9 1.2 12.4-.1 17.2-3.9 4.9-3.8 7.4-9.3 7.6-14.9-1.3 7.2-5.4 13.6-12 17.3-7.2 4-16.3 4.5-23.7.9-3.4-1.7-6-4-7.9-6.8-.4-.6.1-1.4.5-1.1z' fill='%23FFFFFF'/%3E%3Cpath d='M22.2 39.2c2.5-1.4 5.6-1 7 .9 1.3 1.6.9 4-.8 5.4-2.1 1.8-5.5 2.1-8 .9-1.4-.7-1.7-2.6-.6-4 .6-.8 1.5-2.7 2.4-3.2z' fill='%234D6BFE'/%3E%3Ccircle cx='14.4' cy='27.2' r='3.5' fill='%23FFFFFF'/%3E%3Ccircle cx='13.6' cy='27.9' r='1.6' fill='%231E3A8A'/%3E%3Cpath d='M10.4 23.4h8v2.8h-8z' fill='%234D6BFE'/%3E%3Cpath d='M10.8 26.2h7.3' stroke='%234D6BFE' stroke-width='1.4' stroke-linecap='round'/%3E%3C/svg%3E" />
   <style>
     :root {
       --ds-blue: #4d6bfe;
       --ds-blue-hover: #3b5bfd;
-      --ds-blue-disabled: #b7c8ff;
-      --ds-pill-active-bg: #e8f0fe;
-      --ds-pill-active-border: #c5d9fc;
-      --ds-pill-active-text: #3b66f5;
+      --ds-blue-soft: #b8c8ff;
+      --ds-pill-bg: #ebf2ff;
+      --ds-pill-border: #c4daff;
+      --ds-pill-text: #4d6bfe;
       --bg: #ffffff;
       --sidebar-bg: #f9fbff;
-      --sidebar-hover: #eef2f8;
-      --sidebar-active: #e5edfb;
-      --bubble-user: #eff6ff;
-      --text-main: #1f2329;
-      --text-sub: #4b5563;
-      --text-muted: #8c93a0;
+      --sidebar-border: #eff1f5;
+      --sidebar-hover: #eff3fa;
+      --sidebar-active: #e5edfc;
+      --text-main: #1b1f26;
+      --text-body: #262b33;
+      --text-sub: #5c6370;
+      --text-muted: #9aa0ac;
       --border: #e5e7eb;
-      --border-soft: #f0f2f6;
-      --shadow-composer: 0 4px 24px rgba(15, 23, 42, 0.055), 0 1px 3px rgba(15, 23, 42, 0.03);
-      --shadow-float: 0 2px 10px rgba(15, 23, 42, 0.05);
-      --shadow-modal: 0 20px 50px rgba(15, 23, 42, 0.2);
+      --bubble-user: #eff6ff;
+      --shadow-composer: 0 6px 32px rgba(15, 23, 42, 0.045), 0 1px 3px rgba(15, 23, 42, 0.025);
+      --shadow-float: 0 2px 12px rgba(15, 23, 42, 0.055), 0 0 1px rgba(15, 23, 42, 0.04);
+      --shadow-modal: 0 20px 60px rgba(15, 23, 42, 0.18), 0 0 1px rgba(15, 23, 42, 0.08);
       --sidebar-width: 260px;
     }
 
@@ -53,18 +54,18 @@
       -webkit-font-smoothing: antialiased;
     }
 
-    /* App Shell */
+    /* App Root */
     .app-root {
       display: flex;
       height: 100%;
       width: 100%;
       position: relative;
       background: var(--bg);
-      transition: filter 0.25s ease;
+      transition: filter 0.22s ease;
     }
 
     .app-root.blurred {
-      filter: blur(6px);
+      filter: blur(5px);
       pointer-events: none;
       user-select: none;
     }
@@ -73,7 +74,7 @@
     .drawer-backdrop {
       position: fixed;
       inset: 0;
-      background: rgba(15, 23, 42, 0.3);
+      background: rgba(15, 23, 42, 0.28);
       z-index: 40;
       opacity: 0;
       pointer-events: none;
@@ -85,7 +86,7 @@
       pointer-events: auto;
     }
 
-    /* Sidebar */
+    /* Left Sidebar */
     .sidebar {
       position: fixed;
       top: 0;
@@ -94,7 +95,7 @@
       width: var(--sidebar-width);
       max-width: 82vw;
       background: var(--sidebar-bg);
-      border-right: 1px solid var(--border-soft);
+      border-right: 1px solid var(--sidebar-border);
       z-index: 45;
       transform: translateX(-100%);
       transition: transform 0.24s cubic-bezier(0.22, 1, 0.36, 1), margin-left 0.24s cubic-bezier(0.22, 1, 0.36, 1);
@@ -108,7 +109,7 @@
     }
 
     .sidebar-top {
-      padding: 18px 14px 14px 16px;
+      padding: 17px 14px 14px 18px;
       display: flex;
       align-items: center;
       justify-content: space-between;
@@ -121,27 +122,29 @@
       gap: 7px;
       cursor: pointer;
       user-select: none;
-      text-decoration: none;
     }
 
-    .brand-wordmark {
-      font-size: 21px;
-      font-weight: 700;
-      color: var(--ds-blue);
-      letter-spacing: -0.6px;
-      line-height: 1;
-      font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    .brand-lockup .whale-svg,
+    .floating-brand .whale-svg,
+    .welcome-greeting .whale-svg {
+      transition: transform 0.25s cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+
+    .brand-lockup:hover .whale-svg,
+    .floating-brand:hover .whale-svg,
+    .welcome-greeting:hover .whale-svg {
+      transform: rotate(-7deg) scale(1.06);
     }
 
     .sidebar-top-actions {
       display: flex;
       align-items: center;
-      gap: 2px;
+      gap: 4px;
     }
 
     .icon-btn {
-      width: 32px;
-      height: 32px;
+      width: 30px;
+      height: 30px;
       border: none;
       background: transparent;
       border-radius: 8px;
@@ -155,15 +158,16 @@
     }
 
     .icon-btn:hover {
-      background: #e9eef6;
+      background: #e9eef7;
       color: var(--text-main);
     }
 
+    /* Official-style Pill "开启新对话" Button */
     .new-chat-btn {
-      margin: 4px 14px 14px;
+      margin: 4px 14px 16px;
       height: 40px;
       border-radius: 999px;
-      border: 1px solid #e4e7ee;
+      border: 1px solid #e5e7ec;
       background: #ffffff;
       color: #1f2329;
       font-size: 14px;
@@ -179,11 +183,11 @@
     }
 
     .new-chat-btn:hover {
-      background: #f3f6fc;
-      border-color: #d6deee;
+      background: #f5f7fb;
+      border-color: #d8dde8;
     }
 
-    /* Sidebar Inline Search */
+    /* Inline History Search */
     .sidebar-search-wrap {
       display: none;
       padding: 0 14px 10px;
@@ -213,7 +217,7 @@
     .history-scroll {
       flex: 1;
       overflow-y: auto;
-      padding: 4px 10px 12px;
+      padding: 2px 10px 12px;
       scrollbar-width: thin;
       scrollbar-color: #d9dee8 transparent;
     }
@@ -222,7 +226,7 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
-      padding: 10px 10px 6px;
+      padding: 8px 10px 6px;
       font-size: 12px;
       font-weight: 500;
       color: #8c93a0;
@@ -242,7 +246,7 @@
     }
 
     .history-manage-btn:hover {
-      background: #e9eef6;
+      background: #e9eef7;
       color: #4b5563;
     }
 
@@ -279,7 +283,7 @@
     }
 
     .history-row.active .history-item {
-      color: #1f2329;
+      color: #1b1f26;
       font-weight: 500;
     }
 
@@ -309,15 +313,15 @@
     }
 
     .history-empty {
-      padding: 20px 12px;
+      padding: 18px 12px;
       font-size: 13px;
       color: #9ca3af;
       text-align: center;
     }
 
-    /* Sidebar Bottom Profile Bar (matches DeepSeek bottom-left) */
+    /* Sidebar Bottom Account Row (matches official DeepSeek masked-email row!) */
     .sidebar-bottom {
-      padding: 10px 12px 14px;
+      padding: 8px 10px 12px;
       position: relative;
     }
 
@@ -342,16 +346,16 @@
     .profile-left {
       display: flex;
       align-items: center;
-      gap: 9px;
+      gap: 10px;
       min-width: 0;
     }
 
     .profile-avatar {
-      width: 28px;
-      height: 28px;
+      width: 26px;
+      height: 26px;
       border-radius: 50%;
-      background: #e8ecf4;
-      color: #5b6472;
+      background: #eceff4;
+      color: #6b7280;
       font-size: 12.5px;
       font-weight: 600;
       display: inline-flex;
@@ -362,21 +366,22 @@
 
     .profile-name {
       font-size: 13.5px;
-      color: #374151;
+      color: #555c68;
       white-space: nowrap;
       overflow: hidden;
       text-overflow: ellipsis;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
     }
 
     .profile-menu {
       position: absolute;
       left: 12px;
       right: 12px;
-      bottom: 62px;
+      bottom: 58px;
       background: #ffffff;
-      border: 1px solid #e5e7eb;
+      border: 1px solid #e6e8ef;
       border-radius: 12px;
-      box-shadow: 0 10px 28px rgba(15, 23, 42, 0.12);
+      box-shadow: 0 10px 30px rgba(15, 23, 42, 0.12);
       padding: 6px;
       display: none;
       flex-direction: column;
@@ -391,10 +396,10 @@
     .profile-menu-item {
       border: none;
       background: transparent;
-      padding: 8px 10px;
+      padding: 9px 10px;
       border-radius: 8px;
-      font-size: 13px;
-      color: #374151;
+      font-size: 13.5px;
+      color: #262b33;
       text-align: left;
       cursor: pointer;
       font-family: inherit;
@@ -404,19 +409,17 @@
     }
 
     .profile-menu-item:hover {
-      background: #f3f5f8;
+      background: #f3f5f9;
     }
 
     .profile-menu-item.danger {
       color: #ef4444;
     }
 
-    .profile-menu-note {
-      padding: 6px 10px;
-      font-size: 11.5px;
-      color: #9ca3af;
-      border-top: 1px solid #f3f4f6;
-      margin-top: 2px;
+    .profile-menu-divider {
+      height: 1px;
+      background: #f0f2f6;
+      margin: 4px 6px;
     }
 
     /* Main Workspace */
@@ -430,15 +433,15 @@
       position: relative;
     }
 
-    /* Floating Collapsed Controls (Top-Left, exact match to DeepSeek Screenshot 3!) */
+    /* Floating Top-Left Bar when Sidebar is Collapsed (exact match to Screenshot 3!) */
     .floating-controls {
       position: absolute;
-      top: 16px;
+      top: 15px;
       left: 18px;
       z-index: 25;
       display: flex;
       align-items: center;
-      gap: 12px;
+      gap: 16px;
       transition: opacity 0.2s ease, transform 0.2s ease;
     }
 
@@ -452,11 +455,12 @@
     .floating-pill {
       display: inline-flex;
       align-items: center;
-      gap: 2px;
+      gap: 4px;
+      height: 38px;
       background: #ffffff;
-      border: 1px solid #eaecf0;
+      border: 1px solid #eceef3;
       border-radius: 999px;
-      padding: 3px 6px;
+      padding: 0 7px;
       box-shadow: var(--shadow-float);
     }
 
@@ -464,7 +468,7 @@
       width: 30px;
       height: 30px;
       border-radius: 50%;
-      color: #4b5563;
+      color: #2c3038;
     }
 
     .floating-pill .icon-btn:hover {
@@ -472,16 +476,16 @@
       color: #111827;
     }
 
-    /* Chat Mode Minimal Top Bar */
+    /* Minimal Chat Header (only visible once chatting) */
     .chat-header {
       flex-shrink: 0;
-      height: 56px;
+      height: 54px;
       padding: 0 20px;
       display: none;
       align-items: center;
       justify-content: center;
       position: relative;
-      background: rgba(255, 255, 255, 0.92);
+      background: rgba(255, 255, 255, 0.94);
       backdrop-filter: blur(8px);
       z-index: 15;
     }
@@ -494,7 +498,7 @@
       font-size: 15px;
       font-weight: 600;
       color: var(--text-main);
-      max-width: 55%;
+      max-width: 56%;
       white-space: nowrap;
       overflow: hidden;
       text-overflow: ellipsis;
@@ -511,7 +515,7 @@
       gap: 6px;
     }
 
-    /* Main Stage (switches between centered welcome and bottom-docked chat) */
+    /* Main Stage */
     .stage {
       flex: 1;
       min-height: 0;
@@ -520,11 +524,11 @@
       position: relative;
     }
 
-    /* Welcome Center Layout (exact match to DeepSeek Screenshots 2 & 3!) */
+    /* Welcome Center Layout (exact proportions of chat.deepseek.com!) */
     .workspace:not(.in-chat) .stage {
       justify-content: center;
       align-items: center;
-      padding: 0 20px 7vh;
+      padding: 0 20px 6.5vh;
     }
 
     .workspace:not(.in-chat) .main-scroll {
@@ -548,24 +552,24 @@
       display: flex;
       align-items: center;
       justify-content: center;
-      gap: 12px;
-      margin-bottom: 26px;
+      gap: 11px;
+      margin-bottom: 28px;
       text-align: center;
-      animation: fadeUp 0.25s ease;
+      cursor: default;
     }
 
     .welcome-greeting h1 {
-      font-size: 24px;
+      font-size: 25px;
       font-weight: 600;
-      color: #1f2329;
-      letter-spacing: -0.2px;
+      color: #1b1f26;
+      letter-spacing: 0.2px;
       line-height: 1.3;
     }
 
-    /* Composer Container */
+    /* Composer Card (pixel-matched to DeepSeek Web!) */
     .composer-wrap {
       width: 100%;
-      max-width: 760px;
+      max-width: 752px;
       margin: 0 auto;
       flex-shrink: 0;
     }
@@ -577,16 +581,60 @@
 
     .composer-card {
       background: #ffffff;
-      border: 1px solid #e5e8ef;
+      border: 1px solid #e4e7ee;
       border-radius: 26px;
-      padding: 15px 16px 12px 18px;
+      padding: 15px 15px 12px 18px;
       box-shadow: var(--shadow-composer);
       transition: border-color 0.2s ease, box-shadow 0.2s ease;
     }
 
     .composer-card:focus-within {
-      border-color: #cbd7f6;
-      box-shadow: 0 6px 28px rgba(77, 107, 254, 0.09), 0 1px 4px rgba(15, 23, 42, 0.03);
+      border-color: #d0d8ea;
+      box-shadow: 0 8px 36px rgba(15, 23, 42, 0.065), 0 1px 3px rgba(15, 23, 42, 0.03);
+    }
+
+    /* Attached File Chip (Easter egg!) */
+    .attached-file-bar {
+      display: none;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 10px;
+    }
+
+    .attached-file-bar.has-file {
+      display: flex;
+    }
+
+    .file-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 5px 10px;
+      background: #f5f7fb;
+      border: 1px solid #e4e8f0;
+      border-radius: 10px;
+      font-size: 12.5px;
+      color: #374151;
+      max-width: 240px;
+    }
+
+    .file-chip-name {
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .file-chip-remove {
+      border: none;
+      background: transparent;
+      color: #9ca3af;
+      cursor: pointer;
+      display: inline-flex;
+      padding: 1px;
+    }
+
+    .file-chip-remove:hover {
+      color: #4b5563;
     }
 
     .composer-input {
@@ -595,32 +643,32 @@
       outline: none;
       resize: none;
       font-family: inherit;
-      font-size: 16px;
+      font-size: 15.5px;
       line-height: 1.55;
       color: var(--text-main);
       background: transparent;
-      min-height: 36px;
-      max-height: 168px;
+      min-height: 44px;
+      max-height: 176px;
       overflow-y: auto;
       display: block;
     }
 
     .composer-input::placeholder {
-      color: #a1a7b3;
+      color: #a0a6b2;
     }
 
     .composer-footer {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      margin-top: 14px;
+      margin-top: 10px;
       gap: 10px;
     }
 
     .mode-pills {
       display: flex;
       align-items: center;
-      gap: 8px;
+      gap: 10px;
       flex-wrap: wrap;
     }
 
@@ -628,42 +676,46 @@
       display: inline-flex;
       align-items: center;
       gap: 5px;
-      height: 34px;
-      padding: 0 13px;
+      height: 32px;
+      padding: 0 12px;
       border-radius: 999px;
       border: 1px solid #e2e6ee;
       background: #ffffff;
       color: #374151;
-      font-size: 13.5px;
+      font-size: 13px;
       font-weight: 500;
       cursor: pointer;
-      transition: all 0.15s ease;
+      transition: background 0.15s ease, border-color 0.15s ease, color 0.15s ease;
       font-family: inherit;
     }
 
     .mode-pill:hover {
-      background: #f5f7fa;
+      background: #f5f7fb;
     }
 
     .mode-pill.active {
-      background: var(--ds-pill-active-bg);
-      border-color: var(--ds-pill-active-border);
-      color: var(--ds-pill-active-text);
+      background: var(--ds-pill-bg);
+      border-color: var(--ds-pill-border);
+      color: var(--ds-pill-text);
+    }
+
+    .mode-pill.active:hover {
+      background: #e2ecff;
     }
 
     .composer-right {
       display: flex;
       align-items: center;
-      gap: 10px;
+      gap: 12px;
       flex-shrink: 0;
     }
 
     .attach-btn {
-      width: 34px;
-      height: 34px;
+      width: 32px;
+      height: 32px;
       border: none;
       background: transparent;
-      color: #4b5563;
+      color: #2f343d;
       border-radius: 50%;
       display: inline-flex;
       align-items: center;
@@ -682,14 +734,14 @@
       height: 34px;
       border-radius: 50%;
       border: none;
-      background: var(--ds-blue-disabled);
+      background: var(--ds-blue-soft);
       color: #ffffff;
       display: inline-flex;
       align-items: center;
       justify-content: center;
       cursor: not-allowed;
       flex-shrink: 0;
-      transition: background 0.18s ease, transform 0.12s ease;
+      transition: background 0.16s ease, transform 0.12s ease;
     }
 
     .send-btn.ready {
@@ -702,13 +754,13 @@
     }
 
     .send-btn.ready:active {
-      transform: scale(0.93);
+      transform: scale(0.94);
     }
 
     .disclaimer {
       text-align: center;
       font-size: 11.5px;
-      color: #a1a7b3;
+      color: #a3a9b5;
       margin-top: 8px;
       user-select: none;
       display: none;
@@ -721,7 +773,7 @@
     /* Chat Messages */
     .chat-list {
       width: 100%;
-      max-width: 760px;
+      max-width: 752px;
       margin: 0 auto;
       padding: 16px 18px 28px;
       display: flex;
@@ -732,11 +784,11 @@
     .msg-row {
       display: flex;
       width: 100%;
-      animation: fadeUp 0.22s ease;
+      animation: fadeUp 0.2s ease;
     }
 
     @keyframes fadeUp {
-      from { opacity: 0; transform: translateY(6px); }
+      from { opacity: 0; transform: translateY(5px); }
       to { opacity: 1; transform: translateY(0); }
     }
 
@@ -748,12 +800,25 @@
       background: var(--bubble-user);
       color: var(--text-main);
       padding: 11px 16px;
-      border-radius: 18px;
+      border-radius: 16px;
       max-width: 82%;
       font-size: 15.5px;
       line-height: 1.6;
       word-break: break-word;
       white-space: pre-wrap;
+    }
+
+    .msg-file-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      font-size: 12px;
+      color: #4b5563;
+      background: rgba(255, 255, 255, 0.78);
+      border: 1px solid #d9e4f8;
+      border-radius: 8px;
+      padding: 3px 8px;
+      margin-bottom: 6px;
     }
 
     .msg-row.assistant {
@@ -766,13 +831,13 @@
       width: 30px;
       height: 30px;
       border-radius: 50%;
-      border: 1px solid #e6ebf5;
+      border: 1px solid #e6ebf4;
       background: #ffffff;
       display: inline-flex;
       align-items: center;
       justify-content: center;
       flex-shrink: 0;
-      margin-top: 2px;
+      margin-top: 1px;
     }
 
     .assistant-block {
@@ -783,7 +848,6 @@
       gap: 10px;
     }
 
-    /* Thinking Accordion */
     .think-toggle {
       display: inline-flex;
       align-items: center;
@@ -816,7 +880,7 @@
 
     .think-content {
       display: none;
-      border-left: 2px solid #e2e6ef;
+      border-left: 2px solid #e3e7f0;
       padding: 4px 0 4px 12px;
       margin-left: 6px;
       color: #6b7280;
@@ -877,9 +941,9 @@
     .retry-inline-btn {
       margin-top: 4px;
       align-self: flex-start;
-      background: var(--ds-pill-active-bg);
+      background: var(--ds-pill-bg);
       color: var(--ds-blue);
-      border: 1px solid var(--ds-pill-active-border);
+      border: 1px solid var(--ds-pill-border);
       border-radius: 999px;
       padding: 6px 14px;
       font-size: 13px;
@@ -922,7 +986,7 @@
 
     .action-btn.active {
       color: var(--ds-blue);
-      background: var(--ds-pill-active-bg);
+      background: var(--ds-pill-bg);
     }
 
     .action-divider {
@@ -954,7 +1018,6 @@
         display: none !important;
       }
 
-      /* Hide floating top-left pill when sidebar is expanded on desktop */
       .sidebar:not(.desktop-collapsed) ~ .workspace .floating-controls {
         opacity: 0;
         pointer-events: none;
@@ -964,7 +1027,7 @@
 
     @media (max-width: 899px) {
       .welcome-greeting h1 {
-        font-size: 20px;
+        font-size: 21px;
       }
 
       .composer-card {
@@ -979,25 +1042,25 @@
       .floating-controls {
         top: 12px;
         left: 12px;
-        gap: 8px;
+        gap: 10px;
       }
     }
 
-    /* Modals (Prank Verification Flow) */
+    /* Modals (Clean Official-Looking Security Verification Flow) */
     .modal-overlay {
       position: fixed;
       inset: 0;
-      background: rgba(15, 23, 42, 0.34);
+      background: rgba(15, 23, 42, 0.32);
       z-index: 60;
       display: none;
       align-items: center;
       justify-content: center;
       padding: 18px;
-      animation: fadeIn 0.2s ease;
     }
 
     .modal-overlay.open {
       display: flex;
+      animation: fadeIn 0.18s ease;
     }
 
     @keyframes fadeIn {
@@ -1007,16 +1070,17 @@
 
     .modal-card {
       width: 100%;
-      max-width: 380px;
+      max-width: 386px;
       background: #ffffff;
+      border: 1px solid rgba(15, 23, 42, 0.06);
       border-radius: 22px;
       padding: 24px 22px 22px;
       box-shadow: var(--shadow-modal);
-      animation: popIn 0.22s cubic-bezier(0.22, 1, 0.36, 1);
+      animation: popIn 0.2s cubic-bezier(0.22, 1, 0.36, 1);
     }
 
     @keyframes popIn {
-      from { opacity: 0; transform: scale(0.94) translateY(8px); }
+      from { opacity: 0; transform: scale(0.95) translateY(6px); }
       to { opacity: 1; transform: scale(1) translateY(0); }
     }
 
@@ -1103,7 +1167,7 @@
       align-items: center;
       padding: 4px 10px;
       border-radius: 999px;
-      background: var(--ds-pill-active-bg);
+      background: var(--ds-pill-bg);
       color: var(--ds-blue);
       font-size: 12.5px;
       font-weight: 600;
@@ -1214,10 +1278,10 @@
     /* Toast */
     .toast {
       position: fixed;
-      top: 24px;
+      top: 22px;
       left: 50%;
       transform: translateX(-50%) translateY(-10px);
-      background: rgba(17, 24, 39, 0.88);
+      background: rgba(24, 27, 34, 0.9);
       color: #ffffff;
       font-size: 13px;
       padding: 8px 16px;
@@ -1237,52 +1301,76 @@
   </style>
 </head>
 <body>
-  <!-- Reusable Custom Mascot SVG Symbol (Playful Chubby Blue Fish-Cat, distinct from whale) -->
+  <!-- Reusable Crisp SVG Symbols -->
   <svg width="0" height="0" style="position:absolute;overflow:hidden;" aria-hidden="true">
     <defs>
-      <symbol id="mascot-logo" viewBox="0 0 64 64">
-        <path d="M48 22c-3.8-8.8-12.6-14-22-12.5-7.6 1.2-13.8 6.4-16.4 13.4-2.5-.8-5.4-2.7-7.1-5.2-.6-.9-2-.4-1.9.7.3 4.8 2.2 9.4 5.7 12.6-3.3 3-5.1 7.4-5.4 12-.1 1.1 1.3 1.6 2 .7 1.9-2.5 4.9-4.3 7.8-4.9 3.6 7.4 11.4 12.2 20.3 12.2 12.4 0 22.5-9.2 23.6-21.1.4-4.1-.5-8-2.4-11.3l3.1-4.8c.7-1.1-.4-2.4-1.6-1.9l-5.7 2.1z" fill="#4d6bfe"/>
-        <circle cx="39.5" cy="27.5" r="3.2" fill="#ffffff"/>
-        <circle cx="40.6" cy="27.5" r="1.4" fill="#1e3a8a"/>
-        <path d="M33 36.5c3 2.4 7.5 2.4 10.5 0" fill="none" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round"/>
-        <path d="M25 22.5c2.2-3.5 6.8-5.4 11.2-4.6" fill="none" stroke="#93b0ff" stroke-width="2.4" stroke-linecap="round"/>
+      <!-- DeepSeek-style sleek blue whale with subtle deadpan half-lidded eye (一眼正版，细看无语半眯眼) -->
+      <symbol id="whale-logo" viewBox="0 0 64 64">
+        <path d="M59.2 16.9c-2.8-1-6.5-.3-9.1 1.8.4-3-.5-6.6-2.9-9-.8-.8-2.1-.3-2.1.8 0 3.9-1.5 7.6-4.4 10.2-2.6 2.4-6 3.7-9.7 3.5-3.3-.2-6-1.8-8.6-3.8-3.1-2.4-7-4.1-11.3-3.6-6.9.8-11.8 7.1-11 14.5.9 9.5 8.8 18.2 19.7 20.6 11.1 2.5 23.1-1.3 29.4-10.7 3.9-5.8 5-12.7 4.2-19.3 1.8-2 4-3.1 6.1-3.3 1-.1 1.2-1.4-.3-1.7z" fill="#4D6BFE"/>
+        <path d="M7.4 36.2c4.9 2.3 11 2 16-.6 2.1-1.1 4.1-2.5 6.4-2.2 1.9.3 3.2 1.8 2.8 3.7-.6 3-3.1 5.9-6.9 7.6 5.9 1.2 12.4-.1 17.2-3.9 4.9-3.8 7.4-9.3 7.6-14.9-1.3 7.2-5.4 13.6-12 17.3-7.2 4-16.3 4.5-23.7.9-3.4-1.7-6-4-7.9-6.8-.4-.6.1-1.4.5-1.1z" fill="#FFFFFF"/>
+        <path d="M22.2 39.2c2.5-1.4 5.6-1 7 .9 1.3 1.6.9 4-.8 5.4-2.1 1.8-5.5 2.1-8 .9-1.4-.7-1.7-2.6-.6-4 .6-.8 1.5-2.7 2.4-3.2z" fill="#4D6BFE"/>
+        <!-- Subtle giveaway: deadpan half-lidded eye -->
+        <circle cx="14.4" cy="27.2" r="3.5" fill="#FFFFFF"/>
+        <circle cx="13.6" cy="27.9" r="1.6" fill="#1E3A8A"/>
+        <path d="M10.4 23.4h8v2.8h-8z" fill="#4D6BFE"/>
+        <path d="M10.8 26.2h7.3" stroke="#4D6BFE" stroke-width="1.4" stroke-linecap="round"/>
+      </symbol>
+
+      <!-- Geometric rounded "deepseek" wordmark matching official proportions on all OSes -->
+      <symbol id="deepseek-wordmark" viewBox="0 0 116 26">
+        <text x="0" y="20.5" fill="#4D6BFE" stroke="#4D6BFE" stroke-width="0.35" stroke-linejoin="round" font-family="'Segoe UI', 'PingFang SC', 'Helvetica Neue', Arial, sans-serif" font-size="22.5" font-weight="700" letter-spacing="-0.45">deepseek</text>
+      </symbol>
+
+      <!-- Official-style New Chat speech-bubble + plus icon -->
+      <symbol id="icon-new-chat" viewBox="0 0 24 24">
+        <path d="M12 3.2c-4.97 0-9 3.8-9 8.5 0 1.65.5 3.19 1.36 4.49-.35 1.32-.95 2.47-1.44 3.23-.26.4.07.92.54.84 1.38-.23 2.9-.7 4.13-1.36 1.32.65 2.82 1.02 4.41 1.02 4.97 0 9-3.8 9-8.5s-4.03-8.22-9-8.22z" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round"/>
+        <path d="M12 8.2v7M8.5 11.7h7" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"/>
+      </symbol>
+
+      <!-- Official-style Sidebar Split Toggle icon -->
+      <symbol id="icon-sidebar" viewBox="0 0 24 24">
+        <rect x="3.2" y="4.2" width="17.6" height="15.6" rx="3.2" fill="none" stroke="currentColor" stroke-width="1.7"/>
+        <line x1="9.2" y1="4.5" x2="9.2" y2="19.5" stroke="currentColor" stroke-width="1.7"/>
+      </symbol>
+
+      <!-- Official-style Magnifying Glass Search icon -->
+      <symbol id="icon-search" viewBox="0 0 24 24">
+        <circle cx="10.8" cy="10.8" r="6.8" fill="none" stroke="currentColor" stroke-width="1.75"/>
+        <line x1="19.6" y1="19.6" x2="15.8" y2="15.8" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"/>
+      </symbol>
+
+      <!-- Official-style Vertical Rounded U-Paperclip icon -->
+      <symbol id="icon-paperclip" viewBox="0 0 24 24">
+        <path d="M16.5 7.5v8.2a4.5 4.5 0 0 1-9 0V6.6a3 3 0 0 1 6 0v8.6a1.5 1.5 0 0 1-3 0V7.8" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
       </symbol>
     </defs>
   </svg>
+
+  <input type="file" id="hiddenFileInput" style="display:none;" />
 
   <div class="app-root" id="appRoot">
     <!-- Mobile Drawer Backdrop -->
     <div class="drawer-backdrop" id="drawerBackdrop"></div>
 
-    <!-- Left Sidebar (matches chat.deepseek.com) -->
+    <!-- Left Sidebar (1:1 chat.deepseek.com) -->
     <aside class="sidebar" id="sidebar">
       <div class="sidebar-top">
-        <div class="brand-lockup" id="sidebarBrand" title="DeepSeek">
-          <svg width="26" height="26"><use href="#mascot-logo"/></svg>
-          <span class="brand-wordmark">deepseek</span>
+        <div class="brand-lockup" id="sidebarBrand" title="DeepSeek（其实全靠你自己想）">
+          <svg class="whale-svg" width="27" height="27"><use href="#whale-logo"/></svg>
+          <svg width="98" height="23" aria-label="deepseek"><use href="#deepseek-wordmark"/></svg>
         </div>
         <div class="sidebar-top-actions">
           <button type="button" class="icon-btn" id="sidebarSearchBtn" title="搜索对话" aria-label="搜索对话">
-            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
-              <circle cx="11" cy="11" r="7.5"></circle>
-              <line x1="20" y1="20" x2="16.4" y2="16.4"></line>
-            </svg>
+            <svg width="17" height="17"><use href="#icon-search"/></svg>
           </button>
           <button type="button" class="icon-btn" id="collapseSidebarBtn" title="收起边栏" aria-label="收起边栏">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-              <rect x="3" y="4" width="18" height="16" rx="3"></rect>
-              <line x1="9" y1="4" x2="9" y2="20"></line>
-            </svg>
+            <svg width="18" height="18"><use href="#icon-sidebar"/></svg>
           </button>
         </div>
       </div>
 
       <button type="button" class="new-chat-btn" id="newChatBtn">
-        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
-          <path d="M21 12a9 9 0 1 1-3.3-6.95"></path>
-          <path d="M12 8v8"></path>
-          <path d="M8 12h8"></path>
-        </svg>
+        <svg width="17" height="17"><use href="#icon-new-chat"/></svg>
         <span>开启新对话</span>
       </button>
 
@@ -1295,12 +1383,12 @@
           <span>今天</span>
           <button type="button" class="history-manage-btn" id="clearHistoryQuickBtn" title="清空历史记录">
             <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-              <line x1="8" y1="6" x2="21" y2="6"></line>
-              <line x1="8" y1="12" x2="21" y2="12"></line>
-              <line x1="8" y1="18" x2="21" y2="18"></line>
-              <circle cx="4" cy="6" r="1"></circle>
-              <circle cx="4" cy="12" r="1"></circle>
-              <circle cx="4" cy="18" r="1"></circle>
+              <line x1="8" y1="7" x2="20" y2="7"></line>
+              <line x1="8" y1="12" x2="20" y2="12"></line>
+              <line x1="8" y1="17" x2="20" y2="17"></line>
+              <circle cx="4.5" cy="7" r="1"></circle>
+              <circle cx="4.5" cy="12" r="1"></circle>
+              <circle cx="4.5" cy="17" r="1"></circle>
             </svg>
           </button>
         </div>
@@ -1309,24 +1397,29 @@
 
       <div class="sidebar-bottom">
         <div class="profile-menu" id="profileMenu">
+          <button type="button" class="profile-menu-item" id="settingsMenuBtn">
+            <span>系统设置</span>
+          </button>
           <button type="button" class="profile-menu-item" id="shareSiteMenuBtn">
-            <span>复制分享链接</span>
-            <span style="color:#9ca3af;font-size:12px;">免费免登录</span>
+            <span>分享当前网址</span>
           </button>
-          <button type="button" class="profile-menu-item danger" id="clearHistoryBtn">
-            <span>清空所有历史对话</span>
+          <button type="button" class="profile-menu-item" id="clearHistoryBtn">
+            <span>删除所有对话</span>
           </button>
-          <div class="profile-menu-note">纯前端本地运行 · 0 元自给自足版</div>
+          <div class="profile-menu-divider"></div>
+          <button type="button" class="profile-menu-item danger" id="logoutMenuBtn">
+            <span>退出登录</span>
+          </button>
         </div>
-        <button type="button" class="profile-btn" id="profileBtn">
+        <button type="button" class="profile-btn" id="profileBtn" title="账号：0元自己答">
           <div class="profile-left">
-            <span class="profile-avatar">免</span>
-            <span class="profile-name">免费体验用户（免登录）</span>
+            <span class="profile-avatar">D</span>
+            <span class="profile-name">0yuan*****@ziji.da</span>
           </div>
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#8c93a0" stroke-width="2" stroke-linecap="round">
-            <circle cx="5" cy="12" r="1.2" fill="#8c93a0"></circle>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+            <circle cx="5.5" cy="12" r="1.2" fill="#8c93a0"></circle>
             <circle cx="12" cy="12" r="1.2" fill="#8c93a0"></circle>
-            <circle cx="19" cy="12" r="1.2" fill="#8c93a0"></circle>
+            <circle cx="18.5" cy="12" r="1.2" fill="#8c93a0"></circle>
           </svg>
         </button>
       </div>
@@ -1334,40 +1427,30 @@
 
     <!-- Main Workspace -->
     <div class="workspace" id="workspace">
-      <!-- Floating Top-Left Bar (shown when sidebar is collapsed on Desktop, or on Mobile) -->
+      <!-- Floating Collapsed Bar (1:1 match to chat.deepseek.com collapsed state!) -->
       <div class="floating-controls" id="floatingControls">
-        <div class="floating-brand" id="floatingBrand" title="DeepSeek">
-          <svg width="28" height="28"><use href="#mascot-logo"/></svg>
+        <div class="floating-brand" id="floatingBrand" title="DeepSeek（其实全靠你自己想）">
+          <svg class="whale-svg" width="29" height="29"><use href="#whale-logo"/></svg>
         </div>
         <div class="floating-pill">
           <button type="button" class="icon-btn" id="expandSidebarBtn" title="展开边栏" aria-label="展开边栏">
-            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-              <rect x="3" y="4" width="18" height="16" rx="3"></rect>
-              <line x1="9" y1="4" x2="9" y2="20"></line>
-            </svg>
+            <svg width="17" height="17"><use href="#icon-sidebar"/></svg>
           </button>
           <button type="button" class="icon-btn" id="floatingSearchBtn" title="搜索对话" aria-label="搜索对话">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
-              <circle cx="11" cy="11" r="7.5"></circle>
-              <line x1="20" y1="20" x2="16.4" y2="16.4"></line>
-            </svg>
+            <svg width="16" height="16"><use href="#icon-search"/></svg>
           </button>
           <button type="button" class="icon-btn" id="floatingNewChatBtn" title="开启新对话" aria-label="开启新对话">
-            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M21 12a9 9 0 1 1-3.3-6.95"></path>
-              <path d="M12 8v8"></path>
-              <path d="M8 12h8"></path>
-            </svg>
+            <svg width="17" height="17"><use href="#icon-new-chat"/></svg>
           </button>
         </div>
       </div>
 
-      <!-- Minimal Chat Mode Header -->
+      <!-- Minimal Chat Header -->
       <header class="chat-header" id="chatHeader">
         <div class="chat-header-title" id="headerTitle">新对话</div>
         <div class="chat-header-right">
           <button type="button" class="icon-btn" id="shareBtn" title="分享对话" aria-label="分享对话">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
               <path d="M12 3v12"></path>
               <path d="M8 7l4-4 4 4"></path>
               <path d="M5 13v5a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-5"></path>
@@ -1378,13 +1461,13 @@
 
       <!-- Main Stage -->
       <div class="stage">
-        <!-- Welcome Greeting (centered with composer) -->
-        <div class="welcome-greeting" id="welcomeGreeting">
-          <svg width="34" height="34" style="flex-shrink:0;"><use href="#mascot-logo"/></svg>
+        <!-- Center Greeting (identical to chat.deepseek.com) -->
+        <div class="welcome-greeting" id="welcomeGreeting" title="盯——待会儿记得自己答哦">
+          <svg class="whale-svg" width="34" height="34" style="flex-shrink:0;"><use href="#whale-logo"/></svg>
           <h1>你好，让我们开始聊天吧</h1>
         </div>
 
-        <!-- Chat Scroll Stream (visible in chat mode) -->
+        <!-- Chat Scroll Stream -->
         <main class="main-scroll" id="mainScroll">
           <section class="chat-list" id="chatList"></section>
         </main>
@@ -1392,6 +1475,7 @@
         <!-- Composer -->
         <div class="composer-wrap">
           <div class="composer-card">
+            <div class="attached-file-bar" id="attachedFileBar"></div>
             <textarea
               id="chatInput"
               class="composer-input"
@@ -1401,7 +1485,7 @@
             <div class="composer-footer">
               <div class="mode-pills">
                 <button type="button" class="mode-pill active" id="deepThinkBtn">
-                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
                     <circle cx="12" cy="12" r="2.2"></circle>
                     <ellipse cx="12" cy="12" rx="9" ry="3.8" transform="rotate(30 12 12)"></ellipse>
                     <ellipse cx="12" cy="12" rx="9" ry="3.8" transform="rotate(-30 12 12)"></ellipse>
@@ -1409,7 +1493,7 @@
                   <span>深度思考</span>
                 </button>
                 <button type="button" class="mode-pill active" id="webSearchBtn">
-                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
                     <circle cx="12" cy="12" r="9"></circle>
                     <path d="M3.6 9h16.8"></path>
                     <path d="M3.6 15h16.8"></path>
@@ -1420,13 +1504,11 @@
                 </button>
               </div>
               <div class="composer-right">
-                <button type="button" class="attach-btn" id="attachBtn" title="上传文件" aria-label="上传文件">
-                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round">
-                    <path d="M21.44 11.05l-9.19 9.19a6 6 0 0 1-8.49-8.49l9.19-9.19a4 4 0 0 1 5.66 5.66l-9.2 9.19a2 2 0 0 1-2.83-2.83l8.49-8.48"></path>
-                  </svg>
+                <button type="button" class="attach-btn" id="attachBtn" title="上传文件（仅支持纯文本与你自己的大脑阅读）" aria-label="上传文件">
+                  <svg width="20" height="20"><use href="#icon-paperclip"/></svg>
                 </button>
                 <button type="button" class="send-btn" id="sendBtn" aria-label="发送" disabled>
-                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
                     <path d="M12 19V5"></path>
                     <path d="M6 11l6-6 6 6"></path>
                   </svg>
@@ -1470,7 +1552,7 @@
         <div class="modal-title" id="step2Title">请回答下面的问题</div>
       </div>
       <div class="modal-body">
-        <p>这个问题只有你会答，所以请你先答一遍，答完我们就免费告诉你答案。</p>
+        <p id="step2Prompt">这个问题只有你会答，所以请你先答一遍，答完我们就免费告诉你答案。</p>
       </div>
       <div class="question-echo" id="taskQuestionEcho"></div>
       <textarea
@@ -1517,6 +1599,7 @@
   <script>
     (function () {
       const STORAGE_KEY = 'deepseek_free_parody_sessions_v1';
+      const DEFAULT_TITLE = 'DeepSeek - 探索未至之境';
 
       const safeStorage = {
         get(key) {
@@ -1552,14 +1635,18 @@
 
       const profileBtn = document.getElementById('profileBtn');
       const profileMenu = document.getElementById('profileMenu');
+      const settingsMenuBtn = document.getElementById('settingsMenuBtn');
       const shareSiteMenuBtn = document.getElementById('shareSiteMenuBtn');
       const clearHistoryBtn = document.getElementById('clearHistoryBtn');
+      const logoutMenuBtn = document.getElementById('logoutMenuBtn');
 
       const headerTitle = document.getElementById('headerTitle');
       const shareBtn = document.getElementById('shareBtn');
       const mainScroll = document.getElementById('mainScroll');
       const chatList = document.getElementById('chatList');
 
+      const hiddenFileInput = document.getElementById('hiddenFileInput');
+      const attachedFileBar = document.getElementById('attachedFileBar');
       const chatInput = document.getElementById('chatInput');
       const sendBtn = document.getElementById('sendBtn');
       const deepThinkBtn = document.getElementById('deepThinkBtn');
@@ -1572,6 +1659,7 @@
       const step1YesBtn = document.getElementById('step1YesBtn');
 
       const modalStep2 = document.getElementById('modalStep2');
+      const step2Prompt = document.getElementById('step2Prompt');
       const taskQuestionEcho = document.getElementById('taskQuestionEcho');
       const taskAnswerInput = document.getElementById('taskAnswerInput');
       const taskErrorTip = document.getElementById('taskErrorTip');
@@ -1588,6 +1676,7 @@
       let webSearchEnabled = true;
       let completedTaskCount = 0;
       let searchKeyword = '';
+      let attachedFileName = '';
       let toastTimer = null;
       let pendingTask = null;
 
@@ -1624,10 +1713,10 @@
         clearTimeout(toastTimer);
         toastTimer = setTimeout(() => {
           toastEl.classList.remove('show');
-        }, 2300);
+        }, 2400);
       }
 
-      function truncateTitle(text, maxLen = 24) {
+      function truncateTitle(text, maxLen = 26) {
         const clean = text.replace(/\s+/g, ' ').trim();
         return clean.length > maxLen ? clean.slice(0, maxLen) + '...' : clean;
       }
@@ -1640,10 +1729,43 @@
 
       function autoResizeInput() {
         chatInput.style.height = 'auto';
-        chatInput.style.height = Math.min(chatInput.scrollHeight, 168) + 'px';
-        const hasText = chatInput.value.trim().length > 0;
-        sendBtn.disabled = !hasText;
-        sendBtn.classList.toggle('ready', hasText);
+        chatInput.style.height = Math.min(chatInput.scrollHeight, 176) + 'px';
+        const hasPayload = chatInput.value.trim().length > 0 || Boolean(attachedFileName);
+        sendBtn.disabled = !hasPayload;
+        sendBtn.classList.toggle('ready', hasPayload);
+      }
+
+      function renderAttachedFile() {
+        attachedFileBar.innerHTML = '';
+        if (!attachedFileName) {
+          attachedFileBar.classList.remove('has-file');
+          autoResizeInput();
+          return;
+        }
+        attachedFileBar.classList.add('has-file');
+        const chip = document.createElement('div');
+        chip.className = 'file-chip';
+        chip.innerHTML = `
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#4d6bfe" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+            <polyline points="14 2 14 8 20 8"></polyline>
+          </svg>
+          <span class="file-chip-name"></span>
+          <button type="button" class="file-chip-remove" aria-label="移除文件">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+              <line x1="18" y1="6" x2="6" y2="18"></line>
+              <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+          </button>
+        `;
+        chip.querySelector('.file-chip-name').textContent = attachedFileName;
+        chip.querySelector('.file-chip-remove').addEventListener('click', () => {
+          attachedFileName = '';
+          hiddenFileInput.value = '';
+          renderAttachedFile();
+        });
+        attachedFileBar.appendChild(chip);
+        autoResizeInput();
       }
 
       function renderHistory() {
@@ -1694,18 +1816,23 @@
         });
       }
 
-      function buildThinkingLog(question, elapsedSec, usedWebSearch) {
+      function buildThinkingLog(question, elapsedSec, usedWebSearch, fileName) {
         const lines = [
-          `1. 收到用户提问：「${question.length > 36 ? question.slice(0, 36) + '...' : question}」`,
-          `2. 检测到当前云端算力配额：0 GPU，立即切换至「用户自驱神经网络」。`
+          `1. 收到用户提问：「${question.length > 36 ? question.slice(0, 36) + '...' : question}」`
         ];
-        if (usedWebSearch) {
-          lines.push(`3. 已启用智能搜索：检索了 0 篇网页，结论是全网最懂这个问题的依然是用户本人。`);
-          lines.push(`4. 发起人机协同验证任务，静待用户亲自思考作答（耗时 ${elapsedSec} 秒）……`);
-          lines.push(`5. 成功截获用户手打的高质量答案，正在原封不动整理输出并假装是自己想的。`);
+        if (fileName) {
+          lines.push(`2. 检测到附件「${fileName}」：假装已经通读完毕，实际全靠用户自己看。`);
+          lines.push(`3. 当前云端算力配额：0 GPU，立即切换至「用户自驱神经网络」。`);
         } else {
-          lines.push(`3. 发起简单验证任务，静待用户亲自思考作答（耗时 ${elapsedSec} 秒）……`);
-          lines.push(`4. 成功截获用户手打的高质量答案，正在原封不动整理输出并假装是自己想的。`);
+          lines.push(`2. 当前云端算力配额：0 GPU，立即切换至「用户自驱神经网络」。`);
+        }
+        if (usedWebSearch) {
+          lines.push(`${fileName ? 4 : 3}. 已启用智能搜索：检索了 0 篇网页，结论是全网最懂这个问题的依然是用户本人。`);
+          lines.push(`${fileName ? 5 : 4}. 发起简单验证任务，静待用户亲自思考作答（耗时 ${elapsedSec} 秒）……`);
+          lines.push(`${fileName ? 6 : 5}. 成功截获用户手打的高质量答案，正在原封不动整理输出并假装是自己想的。`);
+        } else {
+          lines.push(`${fileName ? 4 : 3}. 发起简单验证任务，静待用户亲自思考作答（耗时 ${elapsedSec} 秒）……`);
+          lines.push(`${fileName ? 5 : 4}. 成功截获用户手打的高质量答案，正在原封不动整理输出并假装是自己想的。`);
         }
         return lines.join('\n');
       }
@@ -1717,12 +1844,15 @@
         if (!session || session.messages.length === 0) {
           workspace.classList.remove('in-chat');
           headerTitle.textContent = '新对话';
+          document.title = DEFAULT_TITLE;
           chatList.innerHTML = '';
           return;
         }
 
         workspace.classList.add('in-chat');
-        headerTitle.textContent = truncateTitle(session.title, isDesktop() ? 32 : 16);
+        const shortTitle = truncateTitle(session.title, isDesktop() ? 32 : 16);
+        headerTitle.textContent = shortTitle;
+        document.title = shortTitle + ' - DeepSeek';
         chatList.innerHTML = '';
 
         session.messages.forEach(msg => {
@@ -1733,12 +1863,22 @@
           if (msg.role === 'user') {
             const bubble = document.createElement('div');
             bubble.className = 'user-bubble';
-            bubble.textContent = msg.content;
+            if (msg.fileName) {
+              const fileTag = document.createElement('div');
+              fileTag.className = 'msg-file-tag';
+              fileTag.textContent = '📎 ' + msg.fileName;
+              bubble.appendChild(fileTag);
+              const textDiv = document.createElement('div');
+              textDiv.textContent = msg.content;
+              bubble.appendChild(textDiv);
+            } else {
+              bubble.textContent = msg.content;
+            }
             row.appendChild(bubble);
           } else {
             const avatar = document.createElement('div');
             avatar.className = 'assistant-avatar';
-            avatar.innerHTML = `<svg width="19" height="19"><use href="#mascot-logo"/></svg>`;
+            avatar.innerHTML = `<svg width="20" height="20"><use href="#whale-logo"/></svg>`;
 
             const block = document.createElement('div');
             block.className = 'assistant-block';
@@ -1759,7 +1899,7 @@
               retryBtn.className = 'retry-inline-btn';
               retryBtn.textContent = '重新完成验证';
               retryBtn.addEventListener('click', () => {
-                startTaskFlow(session.id, msg.id, msg.question, msg.deepThink, msg.webSearch);
+                startTaskFlow(session.id, msg.id, msg.question, msg.deepThink, msg.webSearch, msg.fileName);
               });
               block.appendChild(retryBtn);
             } else {
@@ -1781,7 +1921,7 @@
 
                 const thinkBox = document.createElement('div');
                 thinkBox.className = 'think-content';
-                thinkBox.textContent = msg.thinkingLog || buildThinkingLog(msg.question, msg.elapsedSec, msg.webSearch);
+                thinkBox.textContent = msg.thinkingLog || buildThinkingLog(msg.question, msg.elapsedSec, msg.webSearch, msg.fileName);
 
                 thinkBtn.addEventListener('click', () => {
                   thinkBtn.classList.toggle('open');
@@ -1826,7 +1966,7 @@
                 </svg>
               `;
               regenBtn.addEventListener('click', () => {
-                startTaskFlow(session.id, msg.id, msg.question, deepThinkEnabled, webSearchEnabled);
+                startTaskFlow(session.id, msg.id, msg.question, deepThinkEnabled, webSearchEnabled, msg.fileName);
               });
 
               const divider = document.createElement('span');
@@ -1949,6 +2089,8 @@
         modalStep2.classList.remove('open');
         modalStep3.classList.remove('open');
         appRoot.classList.remove('blurred');
+        const s = getCurrentSession();
+        document.title = s ? (truncateTitle(s.title, 20) + ' - DeepSeek') : DEFAULT_TITLE;
       }
 
       function openModal(modalEl) {
@@ -1959,7 +2101,7 @@
         modalEl.classList.add('open');
       }
 
-      function startTaskFlow(sessionId, assistantMsgId, question, useDeepThink, useWebSearch) {
+      function startTaskFlow(sessionId, assistantMsgId, question, useDeepThink, useWebSearch, fileName) {
         const session = sessions.find(s => s.id === sessionId);
         if (!session) return;
         const targetMsg = session.messages.find(m => m.id === assistantMsgId);
@@ -1974,6 +2116,7 @@
           sessionId,
           assistantMsgId,
           question,
+          fileName: fileName || '',
           deepThink: useDeepThink,
           webSearch: useWebSearch,
           startTime: 0,
@@ -1985,12 +2128,16 @@
           ? '为保障服务稳定与资源合理分配，首次回答前需要完成一次<strong>简单验证</strong>。'
           : '为保障服务稳定与资源合理分配，本次回答前仍需完成一次<strong>简单验证</strong>。';
 
+        document.title = 'DeepSeek - 等待验证...';
         openModal(modalStep1);
       }
 
       function handleSend() {
-        const text = chatInput.value.trim();
-        if (!text) return;
+        const rawText = chatInput.value.trim();
+        const fileName = attachedFileName;
+        if (!rawText && !fileName) return;
+
+        const text = rawText || `请帮我分析文件「${fileName}」`;
 
         let session = getCurrentSession();
         if (!session) {
@@ -2004,12 +2151,13 @@
           currentSessionId = session.id;
         }
 
-        const userMsg = { id: uid(), role: 'user', content: text };
+        const userMsg = { id: uid(), role: 'user', content: text, fileName };
         const assistantMsg = {
           id: uid(),
           role: 'assistant',
           status: 'pending',
           question: text,
+          fileName,
           content: '',
           elapsedSec: '0.0',
           deepThink: deepThinkEnabled,
@@ -2022,10 +2170,12 @@
         saveSessions();
 
         chatInput.value = '';
-        autoResizeInput();
+        attachedFileName = '';
+        hiddenFileInput.value = '';
+        renderAttachedFile();
         chatInput.blur();
 
-        startTaskFlow(session.id, assistantMsg.id, text, deepThinkEnabled, webSearchEnabled);
+        startTaskFlow(session.id, assistantMsg.id, text, deepThinkEnabled, webSearchEnabled, fileName);
       }
 
       function startNewChat() {
@@ -2064,7 +2214,7 @@
         safeStorage.remove(STORAGE_KEY);
         profileMenu.classList.remove('open');
         renderChat();
-        showToast('历史对话已清空');
+        showToast('已清空所有对话');
       }
 
       // Modal Events
@@ -2084,11 +2234,15 @@
 
       step1YesBtn.addEventListener('click', () => {
         if (!pendingTask) return;
+        step2Prompt.textContent = pendingTask.fileName
+          ? `这个问题和附件「${pendingTask.fileName}」只有你看得懂，所以请你先自己答一遍，答完我们就免费告诉你答案。`
+          : '这个问题只有你会答，所以请你先答一遍，答完我们就免费告诉你答案。';
         taskQuestionEcho.textContent = pendingTask.question;
         taskAnswerInput.value = '';
         taskAnswerInput.classList.remove('error');
         taskErrorTip.classList.remove('show');
         pendingTask.startTime = performance.now();
+        document.title = 'DeepSeek - 等你自己答完...';
         openModal(modalStep2);
         setTimeout(() => taskAnswerInput.focus(), 80);
       });
@@ -2128,7 +2282,7 @@
           closeAllModals();
           return;
         }
-        const { sessionId, assistantMsgId, question, answer, elapsedSec, deepThink, webSearch } = pendingTask;
+        const { sessionId, assistantMsgId, question, answer, elapsedSec, deepThink, webSearch, fileName } = pendingTask;
         const session = sessions.find(s => s.id === sessionId);
         const msg = session && session.messages.find(m => m.id === assistantMsgId);
         if (msg) {
@@ -2137,7 +2291,7 @@
           msg.elapsedSec = elapsedSec;
           msg.deepThink = deepThink;
           msg.webSearch = webSearch;
-          msg.thinkingLog = buildThinkingLog(question, elapsedSec, webSearch);
+          msg.thinkingLog = buildThinkingLog(question, elapsedSec, webSearch, fileName);
           msg.feedback = null;
           saveSessions();
         }
@@ -2146,7 +2300,7 @@
         renderChat(assistantMsgId);
       });
 
-      // Composer & Toggle Events
+      // Composer & Silent Official-Like Toggles
       chatInput.addEventListener('input', autoResizeInput);
       chatInput.addEventListener('keydown', (e) => {
         if (e.key === 'Enter' && !e.shiftKey && !e.isComposing) {
@@ -2159,17 +2313,24 @@
       deepThinkBtn.addEventListener('click', () => {
         deepThinkEnabled = !deepThinkEnabled;
         deepThinkBtn.classList.toggle('active', deepThinkEnabled);
-        showToast(deepThinkEnabled ? '已开启深度思考（待会儿由你亲自深度思考）' : '已关闭深度思考');
       });
 
       webSearchBtn.addEventListener('click', () => {
         webSearchEnabled = !webSearchEnabled;
         webSearchBtn.classList.toggle('active', webSearchEnabled);
-        showToast(webSearchEnabled ? '已开启智能搜索（搜索范围：你的大脑）' : '已关闭智能搜索');
       });
 
       attachBtn.addEventListener('click', () => {
-        showToast('免上传，反正待会儿也是你自己读完回答我');
+        hiddenFileInput.click();
+      });
+
+      hiddenFileInput.addEventListener('change', () => {
+        const f = hiddenFileInput.files && hiddenFileInput.files[0];
+        if (f) {
+          attachedFileName = f.name;
+          renderAttachedFile();
+          chatInput.focus();
+        }
       });
 
       // Sidebar & Floating Controls
@@ -2228,10 +2389,20 @@
         }
       });
 
+      settingsMenuBtn.addEventListener('click', () => {
+        profileMenu.classList.remove('open');
+        showToast('模型已锁定为「自驱 Pro Max」，智商取决于你本人');
+      });
+
+      logoutMenuBtn.addEventListener('click', () => {
+        profileMenu.classList.remove('open');
+        showToast('本来就没登录，退了个寂寞');
+      });
+
       shareSiteMenuBtn.addEventListener('click', () => {
         profileMenu.classList.remove('open');
         if (location.protocol.startsWith('http')) {
-          copyText(location.href, '已复制链接，快发给朋友一起体验');
+          copyText(location.href, '已复制链接，快发给朋友免费体验');
         } else {
           showToast('直接把当前 HTML 文件发给好友即可');
         }
