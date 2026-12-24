@@ -3,32 +3,35 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
-  <title>DeepSeek - 完全免费 · 无需登录</title>
-  <meta name="description" content="我是 DeepSeek，完全免费、无需登录、不限次数，欢迎体验。" />
-  <meta property="og:title" content="DeepSeek - 完全免费 · 无需登录" />
-  <meta property="og:description" content="完全免费 · 无需登录 · 不限次数 · 全部功能开放" />
+  <title>DeepSeek - 探索未至之境</title>
+  <meta name="description" content="DeepSeek - 探索未至之境，你好，让我们开始聊天吧。" />
+  <meta property="og:title" content="DeepSeek - 探索未至之境" />
+  <meta property="og:description" content="你好，让我们开始聊天吧" />
   <meta property="og:type" content="website" />
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%234b6bfb'/%3E%3Ccircle cx='32' cy='32' r='16' fill='none' stroke='%23ffffff' stroke-width='4.5'/%3E%3Ccircle cx='26.5' cy='28.5' r='2.5' fill='%23ffffff'/%3E%3Ccircle cx='37.5' cy='28.5' r='2.5' fill='%23ffffff'/%3E%3Cpath d='M25 36.5c2 3 12 3 14 0' fill='none' stroke='%23ffffff' stroke-width='3.5' stroke-linecap='round'/%3E%3C/svg%3E" />
+  <!-- Custom playful blue chubby fish-cat mascot favicon (distinct from whale logo) -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath d='M48 22c-3.8-8.8-12.6-14-22-12.5-7.6 1.2-13.8 6.4-16.4 13.4-2.5-.8-5.4-2.7-7.1-5.2-.6-.9-2-.4-1.9.7.3 4.8 2.2 9.4 5.7 12.6-3.3 3-5.1 7.4-5.4 12-.1 1.1 1.3 1.6 2 .7 1.9-2.5 4.9-4.3 7.8-4.9 3.6 7.4 11.4 12.2 20.3 12.2 12.4 0 22.5-9.2 23.6-21.1.4-4.1-.5-8-2.4-11.3l3.1-4.8c.7-1.1-.4-2.4-1.6-1.9l-5.7 2.1z' fill='%234d6bfe'/%3E%3Ccircle cx='39.5' cy='27.5' r='3.2' fill='%23ffffff'/%3E%3Ccircle cx='40.6' cy='27.5' r='1.4' fill='%231e3a8a'/%3E%3Cpath d='M33 36.5c3 2.4 7.5 2.4 10.5 0' fill='none' stroke='%23ffffff' stroke-width='2.6' stroke-linecap='round'/%3E%3Cpath d='M25 22.5c2.2-3.5 6.8-5.4 11.2-4.6' fill='none' stroke='%2393b0ff' stroke-width='2.4' stroke-linecap='round'/%3E%3C/svg%3E" />
   <style>
     :root {
-      --primary: #4b6bfb;
-      --primary-hover: #3b5bfd;
-      --primary-soft: #eef3ff;
-      --primary-border: #bfd2ff;
+      --ds-blue: #4d6bfe;
+      --ds-blue-hover: #3b5bfd;
+      --ds-blue-disabled: #b7c8ff;
+      --ds-pill-active-bg: #e8f0fe;
+      --ds-pill-active-border: #c5d9fc;
+      --ds-pill-active-text: #3b66f5;
       --bg: #ffffff;
-      --sidebar-bg: #f9fafb;
-      --surface: #f7f8fa;
-      --bubble-user: #eff3f8;
-      --text-main: #111827;
+      --sidebar-bg: #f9fbff;
+      --sidebar-hover: #eef2f8;
+      --sidebar-active: #e5edfb;
+      --bubble-user: #eff6ff;
+      --text-main: #1f2329;
       --text-sub: #4b5563;
-      --text-muted: #9ca3af;
+      --text-muted: #8c93a0;
       --border: #e5e7eb;
-      --border-light: #f0f2f5;
-      --green-bg: #e6f7ed;
-      --green-text: #16a34a;
-      --shadow-card: 0 4px 20px rgba(15, 23, 42, 0.06);
-      --shadow-modal: 0 20px 50px rgba(15, 23, 42, 0.22);
-      --sidebar-width: 268px;
+      --border-soft: #f0f2f6;
+      --shadow-composer: 0 4px 24px rgba(15, 23, 42, 0.055), 0 1px 3px rgba(15, 23, 42, 0.03);
+      --shadow-float: 0 2px 10px rgba(15, 23, 42, 0.05);
+      --shadow-modal: 0 20px 50px rgba(15, 23, 42, 0.2);
+      --sidebar-width: 260px;
     }
 
     * {
@@ -44,13 +47,13 @@
       overflow: hidden;
       background: var(--bg);
       color: var(--text-main);
-      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif;
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Segoe UI", Roboto, sans-serif;
       font-size: 15px;
       line-height: 1.5;
       -webkit-font-smoothing: antialiased;
     }
 
-    /* Root Layout */
+    /* App Shell */
     .app-root {
       display: flex;
       height: 100%;
@@ -66,11 +69,11 @@
       user-select: none;
     }
 
-    /* Sidebar Drawer (Mobile overlay / Desktop persistent) */
+    /* Mobile Drawer Backdrop */
     .drawer-backdrop {
       position: fixed;
       inset: 0;
-      background: rgba(15, 23, 42, 0.35);
+      background: rgba(15, 23, 42, 0.3);
       z-index: 40;
       opacity: 0;
       pointer-events: none;
@@ -82,6 +85,7 @@
       pointer-events: auto;
     }
 
+    /* Sidebar */
     .sidebar {
       position: fixed;
       top: 0;
@@ -90,13 +94,12 @@
       width: var(--sidebar-width);
       max-width: 82vw;
       background: var(--sidebar-bg);
-      border-right: 1px solid var(--border-light);
+      border-right: 1px solid var(--border-soft);
       z-index: 45;
       transform: translateX(-100%);
       transition: transform 0.24s cubic-bezier(0.22, 1, 0.36, 1), margin-left 0.24s cubic-bezier(0.22, 1, 0.36, 1);
       display: flex;
       flex-direction: column;
-      box-shadow: 4px 0 24px rgba(15, 23, 42, 0.12);
       flex-shrink: 0;
     }
 
@@ -104,83 +107,167 @@
       transform: translateX(0);
     }
 
-    .sidebar-header {
-      padding: 15px 14px;
-      border-bottom: 1px solid var(--border-light);
+    .sidebar-top {
+      padding: 18px 14px 14px 16px;
       display: flex;
       align-items: center;
       justify-content: space-between;
-      height: 52px;
+      gap: 8px;
     }
 
-    .sidebar-brand {
-      font-size: 17px;
+    .brand-lockup {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      cursor: pointer;
+      user-select: none;
+      text-decoration: none;
+    }
+
+    .brand-wordmark {
+      font-size: 21px;
       font-weight: 700;
-      color: var(--primary);
+      color: var(--ds-blue);
+      letter-spacing: -0.6px;
+      line-height: 1;
+      font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+
+    .sidebar-top-actions {
       display: flex;
       align-items: center;
-      gap: 8px;
-      letter-spacing: -0.2px;
+      gap: 2px;
+    }
+
+    .icon-btn {
+      width: 32px;
+      height: 32px;
+      border: none;
+      background: transparent;
+      border-radius: 8px;
+      color: #6b7280;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      flex-shrink: 0;
+      transition: background 0.15s ease, color 0.15s ease;
+    }
+
+    .icon-btn:hover {
+      background: #e9eef6;
+      color: var(--text-main);
     }
 
     .new-chat-btn {
-      margin: 14px 14px 10px;
+      margin: 4px 14px 14px;
       height: 40px;
-      border-radius: 12px;
-      border: 1px solid var(--primary-border);
-      background: var(--primary-soft);
-      color: var(--primary);
+      border-radius: 999px;
+      border: 1px solid #e4e7ee;
+      background: #ffffff;
+      color: #1f2329;
       font-size: 14px;
-      font-weight: 600;
+      font-weight: 500;
       display: flex;
       align-items: center;
       justify-content: center;
-      gap: 6px;
+      gap: 7px;
       cursor: pointer;
       font-family: inherit;
-      transition: background 0.15s ease;
+      box-shadow: 0 1px 2px rgba(15, 23, 42, 0.025);
+      transition: background 0.15s ease, border-color 0.15s ease;
     }
 
     .new-chat-btn:hover {
-      background: #e2ebff;
+      background: #f3f6fc;
+      border-color: #d6deee;
     }
 
-    .sidebar-section-label {
-      font-size: 12px;
-      color: #9ca3af;
-      padding: 6px 16px;
+    /* Sidebar Inline Search */
+    .sidebar-search-wrap {
+      display: none;
+      padding: 0 14px 10px;
     }
 
-    .history-list {
+    .sidebar-search-wrap.open {
+      display: block;
+    }
+
+    .sidebar-search-input {
+      width: 100%;
+      height: 34px;
+      padding: 0 12px;
+      border-radius: 10px;
+      border: 1px solid #dce2ec;
+      background: #ffffff;
+      font-size: 13px;
+      color: var(--text-main);
+      outline: none;
+      font-family: inherit;
+    }
+
+    .sidebar-search-input:focus {
+      border-color: var(--ds-blue);
+    }
+
+    .history-scroll {
       flex: 1;
       overflow-y: auto;
-      padding: 4px 10px 16px;
+      padding: 4px 10px 12px;
+      scrollbar-width: thin;
+      scrollbar-color: #d9dee8 transparent;
+    }
+
+    .history-group-header {
       display: flex;
-      flex-direction: column;
-      gap: 3px;
+      align-items: center;
+      justify-content: space-between;
+      padding: 10px 10px 6px;
+      font-size: 12px;
+      font-weight: 500;
+      color: #8c93a0;
+    }
+
+    .history-manage-btn {
+      border: none;
+      background: transparent;
+      color: #8c93a0;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 24px;
+      height: 24px;
+      border-radius: 6px;
+    }
+
+    .history-manage-btn:hover {
+      background: #e9eef6;
+      color: #4b5563;
     }
 
     .history-row {
       display: flex;
       align-items: center;
       border-radius: 10px;
+      margin-bottom: 2px;
       transition: background 0.15s ease;
     }
 
     .history-row:hover {
-      background: #eef0f4;
+      background: var(--sidebar-hover);
     }
 
     .history-row.active {
-      background: var(--primary-soft);
+      background: var(--sidebar-active);
     }
 
     .history-item {
       flex: 1;
       min-width: 0;
-      padding: 10px 10px 10px 12px;
+      padding: 9px 8px 9px 10px;
       font-size: 13.5px;
-      color: #374151;
+      color: #262b33;
       cursor: pointer;
       white-space: nowrap;
       overflow: hidden;
@@ -192,24 +279,24 @@
     }
 
     .history-row.active .history-item {
-      color: var(--primary);
+      color: #1f2329;
       font-weight: 500;
     }
 
     .history-del {
-      width: 28px;
-      height: 28px;
+      width: 26px;
+      height: 26px;
       margin-right: 4px;
       border: none;
       background: transparent;
       color: #9ca3af;
-      border-radius: 7px;
+      border-radius: 6px;
       cursor: pointer;
       display: inline-flex;
       align-items: center;
       justify-content: center;
       opacity: 0;
-      transition: opacity 0.15s ease, color 0.15s ease, background 0.15s ease;
+      transition: opacity 0.15s ease, color 0.15s ease;
     }
 
     .history-row:hover .history-del,
@@ -219,39 +306,120 @@
 
     .history-del:hover {
       color: #ef4444;
-      background: rgba(239, 68, 68, 0.08);
     }
 
-    .sidebar-footer {
-      padding: 12px 14px;
-      border-top: 1px solid var(--border-light);
-      font-size: 12px;
+    .history-empty {
+      padding: 20px 12px;
+      font-size: 13px;
       color: #9ca3af;
-      display: flex;
-      flex-direction: column;
-      gap: 6px;
+      text-align: center;
     }
 
-    .sidebar-footer-row {
+    /* Sidebar Bottom Profile Bar (matches DeepSeek bottom-left) */
+    .sidebar-bottom {
+      padding: 10px 12px 14px;
+      position: relative;
+    }
+
+    .profile-btn {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 8px 10px;
+      border: none;
+      background: transparent;
+      border-radius: 10px;
+      cursor: pointer;
+      font-family: inherit;
+      transition: background 0.15s ease;
+    }
+
+    .profile-btn:hover {
+      background: var(--sidebar-hover);
+    }
+
+    .profile-left {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      min-width: 0;
+    }
+
+    .profile-avatar {
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      background: #e8ecf4;
+      color: #5b6472;
+      font-size: 12.5px;
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .profile-name {
+      font-size: 13.5px;
+      color: #374151;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .profile-menu {
+      position: absolute;
+      left: 12px;
+      right: 12px;
+      bottom: 62px;
+      background: #ffffff;
+      border: 1px solid #e5e7eb;
+      border-radius: 12px;
+      box-shadow: 0 10px 28px rgba(15, 23, 42, 0.12);
+      padding: 6px;
+      display: none;
+      flex-direction: column;
+      gap: 2px;
+      z-index: 50;
+    }
+
+    .profile-menu.open {
+      display: flex;
+    }
+
+    .profile-menu-item {
+      border: none;
+      background: transparent;
+      padding: 8px 10px;
+      border-radius: 8px;
+      font-size: 13px;
+      color: #374151;
+      text-align: left;
+      cursor: pointer;
+      font-family: inherit;
       display: flex;
       align-items: center;
       justify-content: space-between;
     }
 
-    .clear-history-btn {
-      border: none;
-      background: transparent;
-      color: #9ca3af;
-      font-size: 12px;
-      cursor: pointer;
-      font-family: inherit;
+    .profile-menu-item:hover {
+      background: #f3f5f8;
     }
 
-    .clear-history-btn:hover {
+    .profile-menu-item.danger {
       color: #ef4444;
     }
 
-    /* Main Workspace Column */
+    .profile-menu-note {
+      padding: 6px 10px;
+      font-size: 11.5px;
+      color: #9ca3af;
+      border-top: 1px solid #f3f4f6;
+      margin-top: 2px;
+    }
+
+    /* Main Workspace */
     .workspace {
       flex: 1;
       min-width: 0;
@@ -259,445 +427,166 @@
       flex-direction: column;
       height: 100%;
       background: var(--bg);
+      position: relative;
     }
 
-    /* Desktop responsive layout */
-    @media (min-width: 900px) {
-      .sidebar {
-        position: relative;
-        transform: none;
-        box-shadow: none;
-        z-index: 15;
-      }
-
-      .sidebar.desktop-collapsed {
-        margin-left: calc(var(--sidebar-width) * -1);
-      }
-
-      .drawer-backdrop {
-        display: none !important;
-      }
-
-      .welcome-title {
-        font-size: 28px !important;
-      }
-
-      .welcome-subtitle {
-        max-width: 480px !important;
-        font-size: 15px !important;
-      }
-    }
-
-    /* Top Promo Banner */
-    .promo-banner {
-      flex-shrink: 0;
-      background: linear-gradient(90deg, #4b6bfb 0%, #3b5bfd 50%, #5271ff 100%);
-      color: #ffffff;
-      font-size: 12.5px;
-      font-weight: 500;
-      text-align: center;
-      padding: 9px 12px;
-      letter-spacing: 0.2px;
+    /* Floating Collapsed Controls (Top-Left, exact match to DeepSeek Screenshot 3!) */
+    .floating-controls {
+      position: absolute;
+      top: 16px;
+      left: 18px;
+      z-index: 25;
       display: flex;
       align-items: center;
-      justify-content: center;
-      gap: 6px;
-      white-space: nowrap;
-      overflow: hidden;
-      text-overflow: ellipsis;
+      gap: 12px;
+      transition: opacity 0.2s ease, transform 0.2s ease;
     }
 
-    .promo-banner .dot {
-      opacity: 0.65;
-    }
-
-    /* Top Nav Header */
-    .top-header {
-      flex-shrink: 0;
-      height: 52px;
-      padding: 0 14px;
-      border-bottom: 1px solid var(--border-light);
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
-      background: rgba(255, 255, 255, 0.96);
-      z-index: 10;
-    }
-
-    .header-left {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      min-width: 0;
-      flex: 1;
-    }
-
-    .icon-btn {
-      width: 34px;
-      height: 34px;
-      border: none;
-      background: transparent;
-      border-radius: 10px;
-      color: #374151;
+    .floating-brand {
       display: inline-flex;
       align-items: center;
       justify-content: center;
       cursor: pointer;
+    }
+
+    .floating-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 2px;
+      background: #ffffff;
+      border: 1px solid #eaecf0;
+      border-radius: 999px;
+      padding: 3px 6px;
+      box-shadow: var(--shadow-float);
+    }
+
+    .floating-pill .icon-btn {
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+      color: #4b5563;
+    }
+
+    .floating-pill .icon-btn:hover {
+      background: #f2f4f8;
+      color: #111827;
+    }
+
+    /* Chat Mode Minimal Top Bar */
+    .chat-header {
       flex-shrink: 0;
-      transition: background 0.15s ease, color 0.15s ease;
+      height: 56px;
+      padding: 0 20px;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      background: rgba(255, 255, 255, 0.92);
+      backdrop-filter: blur(8px);
+      z-index: 15;
     }
 
-    .icon-btn:hover {
-      background: #f3f4f6;
-      color: var(--text-main);
+    .workspace.in-chat .chat-header {
+      display: flex;
     }
 
-    .icon-btn:active {
-      background: #e5e7eb;
-    }
-
-    .header-title {
-      font-size: 16px;
+    .chat-header-title {
+      font-size: 15px;
       font-weight: 600;
       color: var(--text-main);
+      max-width: 55%;
       white-space: nowrap;
       overflow: hidden;
       text-overflow: ellipsis;
+      text-align: center;
     }
 
-    .header-right {
+    .chat-header-right {
+      position: absolute;
+      right: 16px;
+      top: 50%;
+      transform: translateY(-50%);
       display: flex;
       align-items: center;
-      gap: 8px;
-      flex-shrink: 0;
+      gap: 6px;
     }
 
-    .free-badge {
-      display: inline-flex;
+    /* Main Stage (switches between centered welcome and bottom-docked chat) */
+    .stage {
+      flex: 1;
+      min-height: 0;
+      display: flex;
+      flex-direction: column;
+      position: relative;
+    }
+
+    /* Welcome Center Layout (exact match to DeepSeek Screenshots 2 & 3!) */
+    .workspace:not(.in-chat) .stage {
+      justify-content: center;
       align-items: center;
-      gap: 5px;
-      background: var(--green-bg);
-      color: var(--green-text);
-      font-size: 12px;
-      font-weight: 600;
-      padding: 4px 10px;
-      border-radius: 999px;
-      user-select: none;
+      padding: 0 20px 7vh;
     }
 
-    .free-badge .green-dot {
-      width: 6px;
-      height: 6px;
-      border-radius: 50%;
-      background: #22c55e;
-      display: inline-block;
+    .workspace:not(.in-chat) .main-scroll {
+      display: none;
     }
 
-    /* Main Content Area */
-    .main-area {
+    .workspace.in-chat .welcome-greeting {
+      display: none;
+    }
+
+    .workspace.in-chat .main-scroll {
       flex: 1;
       overflow-y: auto;
       overflow-x: hidden;
       -webkit-overflow-scrolling: touch;
       display: flex;
       flex-direction: column;
-      position: relative;
     }
 
-    /* Welcome Screen */
-    .welcome-screen {
-      flex: 1;
+    .welcome-greeting {
       display: flex;
-      flex-direction: column;
       align-items: center;
       justify-content: center;
-      padding: 28px 24px 40px;
-      text-align: center;
-      max-width: 680px;
-      margin: 0 auto;
-      width: 100%;
-    }
-
-    .welcome-title {
-      font-size: 23px;
-      font-weight: 700;
-      color: var(--text-main);
-      margin-bottom: 14px;
-      letter-spacing: -0.2px;
-    }
-
-    .welcome-subtitle {
-      font-size: 14px;
-      color: #6b7280;
-      line-height: 1.75;
-      max-width: 340px;
+      gap: 12px;
       margin-bottom: 26px;
+      text-align: center;
+      animation: fadeUp 0.25s ease;
     }
 
-    .welcome-pill {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 6px;
-      background: #f2f5ff;
-      border: 1px solid #e1e8ff;
-      color: #4b6bfb;
-      font-size: 13.5px;
+    .welcome-greeting h1 {
+      font-size: 24px;
       font-weight: 600;
-      padding: 10px 22px;
-      border-radius: 999px;
-      margin-bottom: 16px;
-      cursor: pointer;
-      transition: transform 0.15s ease, background 0.15s ease;
+      color: #1f2329;
+      letter-spacing: -0.2px;
+      line-height: 1.3;
     }
 
-    .welcome-pill:active {
-      transform: scale(0.97);
-    }
-
-    .welcome-pill:hover {
-      background: #e8eeff;
-    }
-
-    .welcome-hint {
-      font-size: 12.5px;
-      color: var(--text-muted);
-    }
-
-    /* Chat Messages Container */
-    .chat-list {
-      width: 100%;
-      max-width: 780px;
-      margin: 0 auto;
-      padding: 20px 18px 28px;
-      display: none;
-      flex-direction: column;
-      gap: 22px;
-    }
-
-    .chat-list.active {
-      display: flex;
-    }
-
-    .msg-row {
-      display: flex;
-      flex-direction: column;
-      width: 100%;
-      animation: fadeUp 0.22s ease;
-    }
-
-    @keyframes fadeUp {
-      from { opacity: 0; transform: translateY(6px); }
-      to { opacity: 1; transform: translateY(0); }
-    }
-
-    .msg-row.user {
-      align-items: flex-end;
-    }
-
-    .user-bubble {
-      background: var(--bubble-user);
-      color: var(--text-main);
-      padding: 11px 16px;
-      border-radius: 18px;
-      max-width: 84%;
-      font-size: 15px;
-      line-height: 1.6;
-      word-break: break-word;
-      white-space: pre-wrap;
-    }
-
-    .msg-row.assistant {
-      align-items: flex-start;
-    }
-
-    .assistant-block {
-      width: 100%;
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-    }
-
-    /* Thinking Accordion */
-    .think-toggle {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      background: transparent;
-      border: none;
-      padding: 4px 2px;
-      color: #6b7280;
-      font-size: 13.5px;
-      cursor: pointer;
-      align-self: flex-start;
-      border-radius: 8px;
-      transition: color 0.15s ease;
-      font-family: inherit;
-    }
-
-    .think-toggle:hover {
-      color: var(--text-main);
-    }
-
-    .think-toggle .chevron {
-      transition: transform 0.2s ease;
-    }
-
-    .think-toggle.open .chevron {
-      transform: rotate(180deg);
-    }
-
-    .think-content {
-      display: none;
-      border-left: 2px solid #e5e7eb;
-      padding: 4px 0 4px 12px;
-      margin-left: 6px;
-      margin-top: -2px;
-      margin-bottom: 4px;
-      color: #6b7280;
-      font-size: 13px;
-      line-height: 1.7;
-      white-space: pre-wrap;
-    }
-
-    .think-content.open {
-      display: block;
-    }
-
-    .assistant-text {
-      font-size: 15.5px;
-      line-height: 1.78;
-      color: #111827;
-      word-break: break-word;
-      white-space: pre-wrap;
-    }
-
-    .typing-cursor {
-      display: inline-block;
-      width: 2px;
-      height: 16px;
-      background: var(--primary);
-      vertical-align: text-bottom;
-      margin-left: 2px;
-      animation: blink 0.8s infinite;
-    }
-
-    @keyframes blink {
-      0%, 50% { opacity: 1; }
-      51%, 100% { opacity: 0; }
-    }
-
-    /* Pending / Rejected Placeholder */
-    .pending-status {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      color: #6b7280;
-      font-size: 14px;
-      padding: 4px 0;
-    }
-
-    .spinner {
-      width: 15px;
-      height: 15px;
-      border: 2px solid #dbe4ff;
-      border-top-color: var(--primary);
-      border-radius: 50%;
-      animation: spin 0.75s linear infinite;
-    }
-
-    @keyframes spin {
-      to { transform: rotate(360deg); }
-    }
-
-    .retry-inline-btn {
-      margin-top: 6px;
-      align-self: flex-start;
-      background: var(--primary-soft);
-      color: var(--primary);
-      border: 1px solid var(--primary-border);
-      border-radius: 999px;
-      padding: 6px 14px;
-      font-size: 13px;
-      font-weight: 500;
-      cursor: pointer;
-      font-family: inherit;
-    }
-
-    .retry-inline-btn:hover {
-      background: #e1ebff;
-    }
-
-    /* Action Bar */
-    .action-bar {
-      display: flex;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 6px;
-      margin-top: 2px;
-      color: #9ca3af;
-    }
-
-    .action-btn {
-      width: 30px;
-      height: 30px;
-      border: none;
-      background: transparent;
-      color: #9ca3af;
-      border-radius: 8px;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      cursor: pointer;
-      transition: background 0.15s ease, color 0.15s ease;
-    }
-
-    .action-btn:hover {
-      background: #f3f4f6;
-      color: #4b5563;
-    }
-
-    .action-btn.active {
-      color: var(--primary);
-      background: var(--primary-soft);
-    }
-
-    .action-divider {
-      width: 1px;
-      height: 14px;
-      background: #e5e7eb;
-      margin: 0 3px;
-    }
-
-    .action-note {
-      font-size: 12.5px;
-      color: #9ca3af;
-      margin-left: 4px;
-    }
-
-    /* Composer Area */
+    /* Composer Container */
     .composer-wrap {
-      flex-shrink: 0;
       width: 100%;
-      max-width: 780px;
+      max-width: 760px;
       margin: 0 auto;
-      padding: 6px 16px calc(12px + env(safe-area-inset-bottom));
+      flex-shrink: 0;
+    }
+
+    .workspace.in-chat .composer-wrap {
+      padding: 8px 18px calc(12px + env(safe-area-inset-bottom));
       background: var(--bg);
     }
 
     .composer-card {
       background: #ffffff;
-      border: 1.5px solid #e5e7eb;
-      border-radius: 22px;
-      padding: 12px 14px 10px;
-      box-shadow: var(--shadow-card);
+      border: 1px solid #e5e8ef;
+      border-radius: 26px;
+      padding: 15px 16px 12px 18px;
+      box-shadow: var(--shadow-composer);
       transition: border-color 0.2s ease, box-shadow 0.2s ease;
     }
 
     .composer-card:focus-within {
-      border-color: #9bb5ff;
-      box-shadow: 0 4px 20px rgba(75, 107, 251, 0.10);
+      border-color: #cbd7f6;
+      box-shadow: 0 6px 28px rgba(77, 107, 254, 0.09), 0 1px 4px rgba(15, 23, 42, 0.03);
     }
 
     .composer-input {
@@ -706,26 +595,26 @@
       outline: none;
       resize: none;
       font-family: inherit;
-      font-size: 15.5px;
-      line-height: 1.5;
+      font-size: 16px;
+      line-height: 1.55;
       color: var(--text-main);
       background: transparent;
-      min-height: 26px;
-      max-height: 140px;
+      min-height: 36px;
+      max-height: 168px;
       overflow-y: auto;
       display: block;
     }
 
     .composer-input::placeholder {
-      color: #9ca3af;
+      color: #a1a7b3;
     }
 
     .composer-footer {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      margin-top: 10px;
-      gap: 8px;
+      margin-top: 14px;
+      gap: 10px;
     }
 
     .mode-pills {
@@ -739,13 +628,13 @@
       display: inline-flex;
       align-items: center;
       gap: 5px;
-      height: 32px;
-      padding: 0 12px;
+      height: 34px;
+      padding: 0 13px;
       border-radius: 999px;
-      border: 1px solid #e5e7eb;
+      border: 1px solid #e2e6ee;
       background: #ffffff;
       color: #374151;
-      font-size: 13px;
+      font-size: 13.5px;
       font-weight: 500;
       cursor: pointer;
       transition: all 0.15s ease;
@@ -753,13 +642,39 @@
     }
 
     .mode-pill:hover {
-      background: #f9fafb;
+      background: #f5f7fa;
     }
 
     .mode-pill.active {
-      background: var(--primary-soft);
-      border-color: var(--primary-border);
-      color: #3b5bfd;
+      background: var(--ds-pill-active-bg);
+      border-color: var(--ds-pill-active-border);
+      color: var(--ds-pill-active-text);
+    }
+
+    .composer-right {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-shrink: 0;
+    }
+
+    .attach-btn {
+      width: 34px;
+      height: 34px;
+      border: none;
+      background: transparent;
+      color: #4b5563;
+      border-radius: 50%;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: background 0.15s ease, color 0.15s ease;
+    }
+
+    .attach-btn:hover {
+      background: #f2f4f8;
+      color: #111827;
     }
 
     .send-btn {
@@ -767,24 +682,23 @@
       height: 34px;
       border-radius: 50%;
       border: none;
-      background: #e5e7eb;
-      color: #9ca3af;
+      background: var(--ds-blue-disabled);
+      color: #ffffff;
       display: inline-flex;
       align-items: center;
       justify-content: center;
       cursor: not-allowed;
       flex-shrink: 0;
-      transition: background 0.18s ease, color 0.18s ease, transform 0.12s ease;
+      transition: background 0.18s ease, transform 0.12s ease;
     }
 
     .send-btn.ready {
-      background: var(--primary);
-      color: #ffffff;
+      background: var(--ds-blue);
       cursor: pointer;
     }
 
     .send-btn.ready:hover {
-      background: var(--primary-hover);
+      background: var(--ds-blue-hover);
     }
 
     .send-btn.ready:active {
@@ -794,12 +708,282 @@
     .disclaimer {
       text-align: center;
       font-size: 11.5px;
-      color: #9ca3af;
+      color: #a1a7b3;
       margin-top: 8px;
       user-select: none;
+      display: none;
     }
 
-    /* Modals */
+    .workspace.in-chat .disclaimer {
+      display: block;
+    }
+
+    /* Chat Messages */
+    .chat-list {
+      width: 100%;
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 16px 18px 28px;
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+
+    .msg-row {
+      display: flex;
+      width: 100%;
+      animation: fadeUp 0.22s ease;
+    }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .msg-row.user {
+      justify-content: flex-end;
+    }
+
+    .user-bubble {
+      background: var(--bubble-user);
+      color: var(--text-main);
+      padding: 11px 16px;
+      border-radius: 18px;
+      max-width: 82%;
+      font-size: 15.5px;
+      line-height: 1.6;
+      word-break: break-word;
+      white-space: pre-wrap;
+    }
+
+    .msg-row.assistant {
+      justify-content: flex-start;
+      align-items: flex-start;
+      gap: 12px;
+    }
+
+    .assistant-avatar {
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+      border: 1px solid #e6ebf5;
+      background: #ffffff;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    .assistant-block {
+      flex: 1;
+      min-width: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    /* Thinking Accordion */
+    .think-toggle {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: #f5f7fb;
+      border: none;
+      padding: 6px 12px;
+      color: #4b5563;
+      font-size: 13px;
+      font-weight: 500;
+      cursor: pointer;
+      align-self: flex-start;
+      border-radius: 10px;
+      transition: background 0.15s ease, color 0.15s ease;
+      font-family: inherit;
+    }
+
+    .think-toggle:hover {
+      background: #ebeff7;
+      color: var(--text-main);
+    }
+
+    .think-toggle .chevron {
+      transition: transform 0.2s ease;
+    }
+
+    .think-toggle.open .chevron {
+      transform: rotate(180deg);
+    }
+
+    .think-content {
+      display: none;
+      border-left: 2px solid #e2e6ef;
+      padding: 4px 0 4px 12px;
+      margin-left: 6px;
+      color: #6b7280;
+      font-size: 13.5px;
+      line-height: 1.72;
+      white-space: pre-wrap;
+    }
+
+    .think-content.open {
+      display: block;
+    }
+
+    .assistant-text {
+      font-size: 15.5px;
+      line-height: 1.78;
+      color: #1f2329;
+      word-break: break-word;
+      white-space: pre-wrap;
+    }
+
+    .typing-cursor {
+      display: inline-block;
+      width: 2px;
+      height: 16px;
+      background: var(--ds-blue);
+      vertical-align: text-bottom;
+      margin-left: 2px;
+      animation: blink 0.8s infinite;
+    }
+
+    @keyframes blink {
+      0%, 50% { opacity: 1; }
+      51%, 100% { opacity: 0; }
+    }
+
+    .pending-status {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      color: #6b7280;
+      font-size: 14px;
+      padding: 5px 0;
+    }
+
+    .spinner {
+      width: 15px;
+      height: 15px;
+      border: 2px solid #dbe4ff;
+      border-top-color: var(--ds-blue);
+      border-radius: 50%;
+      animation: spin 0.75s linear infinite;
+    }
+
+    @keyframes spin {
+      to { transform: rotate(360deg); }
+    }
+
+    .retry-inline-btn {
+      margin-top: 4px;
+      align-self: flex-start;
+      background: var(--ds-pill-active-bg);
+      color: var(--ds-blue);
+      border: 1px solid var(--ds-pill-active-border);
+      border-radius: 999px;
+      padding: 6px 14px;
+      font-size: 13px;
+      font-weight: 500;
+      cursor: pointer;
+      font-family: inherit;
+    }
+
+    .retry-inline-btn:hover {
+      background: #dce8fd;
+    }
+
+    .action-bar {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 4px;
+      margin-top: 2px;
+      color: #9ca3af;
+    }
+
+    .action-btn {
+      width: 30px;
+      height: 30px;
+      border: none;
+      background: transparent;
+      color: #8c93a0;
+      border-radius: 8px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: background 0.15s ease, color 0.15s ease;
+    }
+
+    .action-btn:hover {
+      background: #f2f4f8;
+      color: #374151;
+    }
+
+    .action-btn.active {
+      color: var(--ds-blue);
+      background: var(--ds-pill-active-bg);
+    }
+
+    .action-divider {
+      width: 1px;
+      height: 14px;
+      background: #e5e7eb;
+      margin: 0 4px;
+    }
+
+    .action-note {
+      font-size: 12.5px;
+      color: #9ca3af;
+      margin-left: 4px;
+    }
+
+    /* Desktop Layout Rules */
+    @media (min-width: 900px) {
+      .sidebar {
+        position: relative;
+        transform: none;
+        z-index: 15;
+      }
+
+      .sidebar.desktop-collapsed {
+        margin-left: calc(var(--sidebar-width) * -1);
+      }
+
+      .drawer-backdrop {
+        display: none !important;
+      }
+
+      /* Hide floating top-left pill when sidebar is expanded on desktop */
+      .sidebar:not(.desktop-collapsed) ~ .workspace .floating-controls {
+        opacity: 0;
+        pointer-events: none;
+        transform: translateX(-8px);
+      }
+    }
+
+    @media (max-width: 899px) {
+      .welcome-greeting h1 {
+        font-size: 20px;
+      }
+
+      .composer-card {
+        border-radius: 22px;
+        padding: 13px 14px 11px;
+      }
+
+      .assistant-avatar {
+        display: none;
+      }
+
+      .floating-controls {
+        top: 12px;
+        left: 12px;
+        gap: 8px;
+      }
+    }
+
+    /* Modals (Prank Verification Flow) */
     .modal-overlay {
       position: fixed;
       inset: 0;
@@ -896,13 +1080,13 @@
     }
 
     .btn-primary {
-      background: var(--primary);
+      background: var(--ds-blue);
       color: #ffffff;
       padding: 10px 26px;
     }
 
     .btn-primary:hover {
-      background: var(--primary-hover);
+      background: var(--ds-blue-hover);
     }
 
     .btn-full {
@@ -914,14 +1098,13 @@
       margin-top: 18px;
     }
 
-    /* Step 2 Task Modal */
     .task-badge {
       display: inline-flex;
       align-items: center;
       padding: 4px 10px;
       border-radius: 999px;
-      background: var(--primary-soft);
-      color: var(--primary);
+      background: var(--ds-pill-active-bg);
+      color: var(--ds-blue);
       font-size: 12.5px;
       font-weight: 600;
       flex-shrink: 0;
@@ -959,8 +1142,8 @@
     }
 
     .task-textarea:focus {
-      border-color: var(--primary);
-      box-shadow: 0 0 0 3px rgba(75, 107, 251, 0.12);
+      border-color: var(--ds-blue);
+      box-shadow: 0 0 0 3px rgba(77, 107, 254, 0.12);
     }
 
     .task-textarea.error {
@@ -986,10 +1169,9 @@
       display: block;
     }
 
-    /* Step 3 Reward Modal */
     .gift-icon-wrap {
       margin-bottom: 12px;
-      color: var(--primary);
+      color: var(--ds-blue);
     }
 
     .reward-card {
@@ -1006,7 +1188,7 @@
     .reward-plus {
       font-size: 24px;
       font-weight: 800;
-      color: var(--primary);
+      color: var(--ds-blue);
       line-height: 1;
     }
 
@@ -1032,7 +1214,7 @@
     /* Toast */
     .toast {
       position: fixed;
-      top: 68px;
+      top: 24px;
       left: 50%;
       transform: translateX(-50%) translateY(-10px);
       background: rgba(17, 24, 39, 0.88);
@@ -1055,76 +1237,137 @@
   </style>
 </head>
 <body>
+  <!-- Reusable Custom Mascot SVG Symbol (Playful Chubby Blue Fish-Cat, distinct from whale) -->
+  <svg width="0" height="0" style="position:absolute;overflow:hidden;" aria-hidden="true">
+    <defs>
+      <symbol id="mascot-logo" viewBox="0 0 64 64">
+        <path d="M48 22c-3.8-8.8-12.6-14-22-12.5-7.6 1.2-13.8 6.4-16.4 13.4-2.5-.8-5.4-2.7-7.1-5.2-.6-.9-2-.4-1.9.7.3 4.8 2.2 9.4 5.7 12.6-3.3 3-5.1 7.4-5.4 12-.1 1.1 1.3 1.6 2 .7 1.9-2.5 4.9-4.3 7.8-4.9 3.6 7.4 11.4 12.2 20.3 12.2 12.4 0 22.5-9.2 23.6-21.1.4-4.1-.5-8-2.4-11.3l3.1-4.8c.7-1.1-.4-2.4-1.6-1.9l-5.7 2.1z" fill="#4d6bfe"/>
+        <circle cx="39.5" cy="27.5" r="3.2" fill="#ffffff"/>
+        <circle cx="40.6" cy="27.5" r="1.4" fill="#1e3a8a"/>
+        <path d="M33 36.5c3 2.4 7.5 2.4 10.5 0" fill="none" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round"/>
+        <path d="M25 22.5c2.2-3.5 6.8-5.4 11.2-4.6" fill="none" stroke="#93b0ff" stroke-width="2.4" stroke-linecap="round"/>
+      </symbol>
+    </defs>
+  </svg>
+
   <div class="app-root" id="appRoot">
     <!-- Mobile Drawer Backdrop -->
     <div class="drawer-backdrop" id="drawerBackdrop"></div>
 
-    <!-- Sidebar (Persistent on Desktop, Slide Drawer on Mobile) -->
+    <!-- Left Sidebar (matches chat.deepseek.com) -->
     <aside class="sidebar" id="sidebar">
-      <div class="sidebar-header">
-        <div class="sidebar-brand">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
-            <circle cx="12" cy="12" r="9"></circle>
-            <path d="M8 13s1.5 2 4 2 4-2 4-2"></path>
-            <line x1="9" y1="9" x2="9.01" y2="9"></line>
-            <line x1="15" y1="9" x2="15.01" y2="9"></line>
-          </svg>
-          <span>DeepSeek</span>
+      <div class="sidebar-top">
+        <div class="brand-lockup" id="sidebarBrand" title="DeepSeek">
+          <svg width="26" height="26"><use href="#mascot-logo"/></svg>
+          <span class="brand-wordmark">deepseek</span>
         </div>
-        <button class="icon-btn" id="closeDrawerBtn" aria-label="收起侧边栏" title="收起侧边栏">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
-            <line x1="18" y1="6" x2="6" y2="18"></line>
-            <line x1="6" y1="6" x2="18" y2="18"></line>
-          </svg>
-        </button>
+        <div class="sidebar-top-actions">
+          <button type="button" class="icon-btn" id="sidebarSearchBtn" title="搜索对话" aria-label="搜索对话">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="11" cy="11" r="7.5"></circle>
+              <line x1="20" y1="20" x2="16.4" y2="16.4"></line>
+            </svg>
+          </button>
+          <button type="button" class="icon-btn" id="collapseSidebarBtn" title="收起边栏" aria-label="收起边栏">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="4" width="18" height="16" rx="3"></rect>
+              <line x1="9" y1="4" x2="9" y2="20"></line>
+            </svg>
+          </button>
+        </div>
       </div>
-      <button class="new-chat-btn" id="newChatBtn">
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
-          <line x1="12" y1="5" x2="12" y2="19"></line>
-          <line x1="5" y1="12" x2="19" y2="12"></line>
+
+      <button type="button" class="new-chat-btn" id="newChatBtn">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M21 12a9 9 0 1 1-3.3-6.95"></path>
+          <path d="M12 8v8"></path>
+          <path d="M8 12h8"></path>
         </svg>
         <span>开启新对话</span>
       </button>
-      <div class="sidebar-section-label">最近对话</div>
-      <div class="history-list" id="historyList"></div>
-      <div class="sidebar-footer">
-        <div class="sidebar-footer-row">
-          <span>余额：¥0（无限自给自足）</span>
-          <button class="clear-history-btn" id="clearHistoryBtn">清空</button>
+
+      <div class="sidebar-search-wrap" id="sidebarSearchWrap">
+        <input type="text" class="sidebar-search-input" id="sidebarSearchInput" placeholder="搜索历史对话..." />
+      </div>
+
+      <div class="history-scroll" id="historyScroll">
+        <div class="history-group-header" id="historyGroupHeader" style="display:none;">
+          <span>今天</span>
+          <button type="button" class="history-manage-btn" id="clearHistoryQuickBtn" title="清空历史记录">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="8" y1="6" x2="21" y2="6"></line>
+              <line x1="8" y1="12" x2="21" y2="12"></line>
+              <line x1="8" y1="18" x2="21" y2="18"></line>
+              <circle cx="4" cy="6" r="1"></circle>
+              <circle cx="4" cy="12" r="1"></circle>
+              <circle cx="4" cy="18" r="1"></circle>
+            </svg>
+          </button>
         </div>
-        <div style="font-size: 11px; color: #b0b7c3;">纯前端娱乐整活 · 无登录 · 数据仅存本地</div>
+        <div id="historyList"></div>
+      </div>
+
+      <div class="sidebar-bottom">
+        <div class="profile-menu" id="profileMenu">
+          <button type="button" class="profile-menu-item" id="shareSiteMenuBtn">
+            <span>复制分享链接</span>
+            <span style="color:#9ca3af;font-size:12px;">免费免登录</span>
+          </button>
+          <button type="button" class="profile-menu-item danger" id="clearHistoryBtn">
+            <span>清空所有历史对话</span>
+          </button>
+          <div class="profile-menu-note">纯前端本地运行 · 0 元自给自足版</div>
+        </div>
+        <button type="button" class="profile-btn" id="profileBtn">
+          <div class="profile-left">
+            <span class="profile-avatar">免</span>
+            <span class="profile-name">免费体验用户（免登录）</span>
+          </div>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#8c93a0" stroke-width="2" stroke-linecap="round">
+            <circle cx="5" cy="12" r="1.2" fill="#8c93a0"></circle>
+            <circle cx="12" cy="12" r="1.2" fill="#8c93a0"></circle>
+            <circle cx="19" cy="12" r="1.2" fill="#8c93a0"></circle>
+          </svg>
+        </button>
       </div>
     </aside>
 
     <!-- Main Workspace -->
-    <div class="workspace">
-      <!-- Top Gradient Banner -->
-      <div class="promo-banner">
-        <span>🎉 完全免费</span>
-        <span class="dot">·</span>
-        <span>无需登录</span>
-        <span class="dot">·</span>
-        <span>不限次数</span>
-        <span class="dot">·</span>
-        <span>全部功能开放</span>
-      </div>
-
-      <!-- Header -->
-      <header class="top-header">
-        <div class="header-left">
-          <button class="icon-btn" id="menuBtn" aria-label="切换侧边栏" title="历史对话">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
-              <line x1="4" y1="7" x2="20" y2="7"></line>
-              <line x1="4" y1="12" x2="20" y2="12"></line>
-              <line x1="4" y1="17" x2="20" y2="17"></line>
+    <div class="workspace" id="workspace">
+      <!-- Floating Top-Left Bar (shown when sidebar is collapsed on Desktop, or on Mobile) -->
+      <div class="floating-controls" id="floatingControls">
+        <div class="floating-brand" id="floatingBrand" title="DeepSeek">
+          <svg width="28" height="28"><use href="#mascot-logo"/></svg>
+        </div>
+        <div class="floating-pill">
+          <button type="button" class="icon-btn" id="expandSidebarBtn" title="展开边栏" aria-label="展开边栏">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="4" width="18" height="16" rx="3"></rect>
+              <line x1="9" y1="4" x2="9" y2="20"></line>
             </svg>
           </button>
-          <div class="header-title" id="headerTitle">新对话</div>
+          <button type="button" class="icon-btn" id="floatingSearchBtn" title="搜索对话" aria-label="搜索对话">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="11" cy="11" r="7.5"></circle>
+              <line x1="20" y1="20" x2="16.4" y2="16.4"></line>
+            </svg>
+          </button>
+          <button type="button" class="icon-btn" id="floatingNewChatBtn" title="开启新对话" aria-label="开启新对话">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 12a9 9 0 1 1-3.3-6.95"></path>
+              <path d="M12 8v8"></path>
+              <path d="M8 12h8"></path>
+            </svg>
+          </button>
         </div>
-        <div class="header-right">
-          <span class="free-badge"><span class="green-dot"></span>完全免费</span>
-          <button class="icon-btn" id="shareBtn" aria-label="分享链接或对话" title="分享">
-            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+      </div>
+
+      <!-- Minimal Chat Mode Header -->
+      <header class="chat-header" id="chatHeader">
+        <div class="chat-header-title" id="headerTitle">新对话</div>
+        <div class="chat-header-right">
+          <button type="button" class="icon-btn" id="shareBtn" title="分享对话" aria-label="分享对话">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
               <path d="M12 3v12"></path>
               <path d="M8 7l4-4 4 4"></path>
               <path d="M5 13v5a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-5"></path>
@@ -1133,63 +1376,67 @@
         </div>
       </header>
 
-      <!-- Main Scroll Area -->
-      <main class="main-area" id="mainArea">
-        <!-- Welcome Screen -->
-        <section class="welcome-screen" id="welcomeScreen">
-          <h1 class="welcome-title">我是 DeepSeek，很高兴见到你！</h1>
-          <p class="welcome-subtitle">我可以帮你写代码、读文件、写作各种创意内容，请把你的任务交给我吧~</p>
-          <div class="welcome-pill" id="welcomePill">
-            <span>🔥</span>
-            <span>完全免费 · 不限次数 · 无需付费</span>
-          </div>
-          <div class="welcome-hint">支持长文本、文件上传与联网搜索</div>
-        </section>
-
-        <!-- Chat List -->
-        <section class="chat-list" id="chatList"></section>
-      </main>
-
-      <!-- Composer -->
-      <footer class="composer-wrap">
-        <div class="composer-card">
-          <textarea
-            id="chatInput"
-            class="composer-input"
-            rows="1"
-            placeholder="给 DeepSeek 发送消息"
-          ></textarea>
-          <div class="composer-footer">
-            <div class="mode-pills">
-              <button type="button" class="mode-pill active" id="deepThinkBtn">
-                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
-                  <circle cx="12" cy="12" r="2.2"></circle>
-                  <ellipse cx="12" cy="12" rx="9" ry="3.8" transform="rotate(30 12 12)"></ellipse>
-                  <ellipse cx="12" cy="12" rx="9" ry="3.8" transform="rotate(-30 12 12)"></ellipse>
-                </svg>
-                <span>深度思考</span>
-              </button>
-              <button type="button" class="mode-pill" id="webSearchBtn">
-                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
-                  <circle cx="12" cy="12" r="9"></circle>
-                  <path d="M3.6 9h16.8"></path>
-                  <path d="M3.6 15h16.8"></path>
-                  <path d="M12 3a13.5 13.5 0 0 0 0 18"></path>
-                  <path d="M12 3a13.5 13.5 0 0 1 0 18"></path>
-                </svg>
-                <span>智能搜索</span>
-              </button>
-            </div>
-            <button type="button" class="send-btn" id="sendBtn" aria-label="发送" disabled>
-              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M12 19V5"></path>
-                <path d="M6 11l6-6 6 6"></path>
-              </svg>
-            </button>
-          </div>
+      <!-- Main Stage -->
+      <div class="stage">
+        <!-- Welcome Greeting (centered with composer) -->
+        <div class="welcome-greeting" id="welcomeGreeting">
+          <svg width="34" height="34" style="flex-shrink:0;"><use href="#mascot-logo"/></svg>
+          <h1>你好，让我们开始聊天吧</h1>
         </div>
-        <div class="disclaimer">内容由 AI 生成，请仔细甄别</div>
-      </footer>
+
+        <!-- Chat Scroll Stream (visible in chat mode) -->
+        <main class="main-scroll" id="mainScroll">
+          <section class="chat-list" id="chatList"></section>
+        </main>
+
+        <!-- Composer -->
+        <div class="composer-wrap">
+          <div class="composer-card">
+            <textarea
+              id="chatInput"
+              class="composer-input"
+              rows="1"
+              placeholder="给 DeepSeek 发送消息"
+            ></textarea>
+            <div class="composer-footer">
+              <div class="mode-pills">
+                <button type="button" class="mode-pill active" id="deepThinkBtn">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="2.2"></circle>
+                    <ellipse cx="12" cy="12" rx="9" ry="3.8" transform="rotate(30 12 12)"></ellipse>
+                    <ellipse cx="12" cy="12" rx="9" ry="3.8" transform="rotate(-30 12 12)"></ellipse>
+                  </svg>
+                  <span>深度思考</span>
+                </button>
+                <button type="button" class="mode-pill active" id="webSearchBtn">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="9"></circle>
+                    <path d="M3.6 9h16.8"></path>
+                    <path d="M3.6 15h16.8"></path>
+                    <path d="M12 3a13.5 13.5 0 0 0 0 18"></path>
+                    <path d="M12 3a13.5 13.5 0 0 1 0 18"></path>
+                  </svg>
+                  <span>智能搜索</span>
+                </button>
+              </div>
+              <div class="composer-right">
+                <button type="button" class="attach-btn" id="attachBtn" title="上传文件" aria-label="上传文件">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21.44 11.05l-9.19 9.19a6 6 0 0 1-8.49-8.49l9.19-9.19a4 4 0 0 1 5.66 5.66l-9.2 9.19a2 2 0 0 1-2.83-2.83l8.49-8.48"></path>
+                  </svg>
+                </button>
+                <button type="button" class="send-btn" id="sendBtn" aria-label="发送" disabled>
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 19V5"></path>
+                    <path d="M6 11l6-6 6 6"></path>
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </div>
+          <div class="disclaimer">内容由 AI 生成，请仔细甄别</div>
+        </div>
+      </div>
     </div>
   </div>
 
@@ -1197,10 +1444,10 @@
   <div class="modal-overlay" id="modalStep1">
     <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="step1Title">
       <div class="modal-header">
-        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#4b6bfb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#4d6bfe" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;">
           <circle cx="12" cy="12" r="9.5"></circle>
           <line x1="12" y1="16" x2="12" y2="11.5"></line>
-          <circle cx="12" cy="8" r="0.6" fill="#4b6bfb"></circle>
+          <circle cx="12" cy="8" r="0.6" fill="#4d6bfe"></circle>
         </svg>
         <div class="modal-title" id="step1Title">需要先完成一个任务</div>
       </div>
@@ -1284,24 +1531,40 @@
       };
 
       const appRoot = document.getElementById('appRoot');
+      const workspace = document.getElementById('workspace');
+      const sidebar = document.getElementById('sidebar');
+      const drawerBackdrop = document.getElementById('drawerBackdrop');
+
+      const sidebarBrand = document.getElementById('sidebarBrand');
+      const floatingBrand = document.getElementById('floatingBrand');
+      const collapseSidebarBtn = document.getElementById('collapseSidebarBtn');
+      const expandSidebarBtn = document.getElementById('expandSidebarBtn');
+      const sidebarSearchBtn = document.getElementById('sidebarSearchBtn');
+      const floatingSearchBtn = document.getElementById('floatingSearchBtn');
+      const sidebarSearchWrap = document.getElementById('sidebarSearchWrap');
+      const sidebarSearchInput = document.getElementById('sidebarSearchInput');
+      const newChatBtn = document.getElementById('newChatBtn');
+      const floatingNewChatBtn = document.getElementById('floatingNewChatBtn');
+
+      const historyGroupHeader = document.getElementById('historyGroupHeader');
+      const historyList = document.getElementById('historyList');
+      const clearHistoryQuickBtn = document.getElementById('clearHistoryQuickBtn');
+
+      const profileBtn = document.getElementById('profileBtn');
+      const profileMenu = document.getElementById('profileMenu');
+      const shareSiteMenuBtn = document.getElementById('shareSiteMenuBtn');
+      const clearHistoryBtn = document.getElementById('clearHistoryBtn');
+
       const headerTitle = document.getElementById('headerTitle');
-      const welcomeScreen = document.getElementById('welcomeScreen');
-      const welcomePill = document.getElementById('welcomePill');
+      const shareBtn = document.getElementById('shareBtn');
+      const mainScroll = document.getElementById('mainScroll');
       const chatList = document.getElementById('chatList');
-      const mainArea = document.getElementById('mainArea');
+
       const chatInput = document.getElementById('chatInput');
       const sendBtn = document.getElementById('sendBtn');
       const deepThinkBtn = document.getElementById('deepThinkBtn');
       const webSearchBtn = document.getElementById('webSearchBtn');
-      const menuBtn = document.getElementById('menuBtn');
-      const shareBtn = document.getElementById('shareBtn');
-
-      const sidebar = document.getElementById('sidebar');
-      const drawerBackdrop = document.getElementById('drawerBackdrop');
-      const closeDrawerBtn = document.getElementById('closeDrawerBtn');
-      const newChatBtn = document.getElementById('newChatBtn');
-      const historyList = document.getElementById('historyList');
-      const clearHistoryBtn = document.getElementById('clearHistoryBtn');
+      const attachBtn = document.getElementById('attachBtn');
 
       const modalStep1 = document.getElementById('modalStep1');
       const step1Desc = document.getElementById('step1Desc');
@@ -1322,8 +1585,9 @@
       let sessions = loadSessions();
       let currentSessionId = null;
       let deepThinkEnabled = true;
-      let webSearchEnabled = false;
+      let webSearchEnabled = true;
       let completedTaskCount = 0;
+      let searchKeyword = '';
       let toastTimer = null;
       let pendingTask = null;
 
@@ -1343,7 +1607,7 @@
       }
 
       function saveSessions() {
-        safeStorage.set(STORAGE_KEY, JSON.stringify(sessions.slice(0, 30)));
+        safeStorage.set(STORAGE_KEY, JSON.stringify(sessions.slice(0, 40)));
       }
 
       function getCurrentSession() {
@@ -1360,23 +1624,23 @@
         clearTimeout(toastTimer);
         toastTimer = setTimeout(() => {
           toastEl.classList.remove('show');
-        }, 2200);
+        }, 2300);
       }
 
-      function truncateTitle(text, maxLen = 18) {
+      function truncateTitle(text, maxLen = 24) {
         const clean = text.replace(/\s+/g, ' ').trim();
         return clean.length > maxLen ? clean.slice(0, maxLen) + '...' : clean;
       }
 
       function scrollToBottom() {
         requestAnimationFrame(() => {
-          mainArea.scrollTop = mainArea.scrollHeight;
+          mainScroll.scrollTop = mainScroll.scrollHeight;
         });
       }
 
       function autoResizeInput() {
         chatInput.style.height = 'auto';
-        chatInput.style.height = Math.min(chatInput.scrollHeight, 140) + 'px';
+        chatInput.style.height = Math.min(chatInput.scrollHeight, 168) + 'px';
         const hasText = chatInput.value.trim().length > 0;
         sendBtn.disabled = !hasText;
         sendBtn.classList.toggle('ready', hasText);
@@ -1384,14 +1648,23 @@
 
       function renderHistory() {
         historyList.innerHTML = '';
-        if (sessions.length === 0) {
-          const empty = document.createElement('div');
-          empty.style.cssText = 'padding: 18px 12px; font-size: 13px; color: #9ca3af; text-align: center;';
-          empty.textContent = '暂无历史对话';
-          historyList.appendChild(empty);
+        const filtered = searchKeyword
+          ? sessions.filter(s => (s.title || '').toLowerCase().includes(searchKeyword.toLowerCase()))
+          : sessions;
+
+        historyGroupHeader.style.display = filtered.length > 0 ? 'flex' : 'none';
+
+        if (filtered.length === 0) {
+          if (searchKeyword) {
+            const empty = document.createElement('div');
+            empty.className = 'history-empty';
+            empty.textContent = '没有找到匹配的对话';
+            historyList.appendChild(empty);
+          }
           return;
         }
-        sessions.forEach(session => {
+
+        filtered.forEach(session => {
           const row = document.createElement('div');
           row.className = 'history-row' + (session.id === currentSessionId ? ' active' : '');
 
@@ -1442,16 +1715,14 @@
         renderHistory();
 
         if (!session || session.messages.length === 0) {
+          workspace.classList.remove('in-chat');
           headerTitle.textContent = '新对话';
-          welcomeScreen.style.display = 'flex';
-          chatList.classList.remove('active');
           chatList.innerHTML = '';
           return;
         }
 
-        headerTitle.textContent = truncateTitle(session.title, isDesktop() ? 30 : 15);
-        welcomeScreen.style.display = 'none';
-        chatList.classList.add('active');
+        workspace.classList.add('in-chat');
+        headerTitle.textContent = truncateTitle(session.title, isDesktop() ? 32 : 16);
         chatList.innerHTML = '';
 
         session.messages.forEach(msg => {
@@ -1465,6 +1736,10 @@
             bubble.textContent = msg.content;
             row.appendChild(bubble);
           } else {
+            const avatar = document.createElement('div');
+            avatar.className = 'assistant-avatar';
+            avatar.innerHTML = `<svg width="19" height="19"><use href="#mascot-logo"/></svg>`;
+
             const block = document.createElement('div');
             block.className = 'assistant-block';
 
@@ -1493,7 +1768,7 @@
                 thinkBtn.type = 'button';
                 thinkBtn.className = 'think-toggle';
                 thinkBtn.innerHTML = `
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
                     <path d="M9 18h6"></path>
                     <path d="M10 22h4"></path>
                     <path d="M12 2a7 7 0 0 0-4 12.7c.6.5 1 1.3 1 2.3h6c0-1 .4-1.8 1-2.3A7 7 0 0 0 12 2z"></path>
@@ -1529,7 +1804,7 @@
               copyBtn.className = 'action-btn';
               copyBtn.title = '复制';
               copyBtn.innerHTML = `
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
                   <rect x="9" y="9" width="13" height="13" rx="2"></rect>
                   <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
                 </svg>
@@ -1543,7 +1818,7 @@
               regenBtn.className = 'action-btn';
               regenBtn.title = '重新生成';
               regenBtn.innerHTML = `
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
                   <path d="M21 12a9 9 0 0 0-9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"></path>
                   <path d="M3 3v5h5"></path>
                   <path d="M3 12a9 9 0 0 0 9 9 9.75 9.75 0 0 0 6.74-2.74L21 16"></path>
@@ -1562,7 +1837,7 @@
               likeBtn.className = 'action-btn' + (msg.feedback === 'like' ? ' active' : '');
               likeBtn.title = '赞';
               likeBtn.innerHTML = `
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
                   <path d="M7 10v12"></path>
                   <path d="M15 5.88 14 10h5.83a2 2 0 0 1 1.92 2.56l-2.33 8A2 2 0 0 1 17.5 22H4a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2h2.76a2 2 0 0 0 1.79-1.11L12 2a3.13 3.13 0 0 1 3 3.88Z"></path>
                 </svg>
@@ -1579,7 +1854,7 @@
               dislikeBtn.className = 'action-btn' + (msg.feedback === 'dislike' ? ' active' : '');
               dislikeBtn.title = '踩';
               dislikeBtn.innerHTML = `
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
                   <path d="M17 14V2"></path>
                   <path d="M9 18.12 10 14H4.17a2 2 0 0 1-1.92-2.56l2.33-8A2 2 0 0 1 6.5 2H20a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-2.76a2 2 0 0 0-1.79 1.11L12 22a3.13 3.13 0 0 1-3-3.88Z"></path>
                 </svg>
@@ -1611,7 +1886,7 @@
               }
             }
 
-            row.appendChild(block);
+            row.append(avatar, block);
           }
 
           chatList.appendChild(row);
@@ -1753,6 +2028,46 @@
         startTaskFlow(session.id, assistantMsg.id, text, deepThinkEnabled, webSearchEnabled);
       }
 
+      function startNewChat() {
+        currentSessionId = null;
+        if (!isDesktop()) closeMobileDrawer();
+        renderChat();
+        chatInput.focus();
+      }
+
+      function openMobileDrawer() {
+        renderHistory();
+        sidebar.classList.add('open');
+        drawerBackdrop.classList.add('open');
+      }
+
+      function closeMobileDrawer() {
+        sidebar.classList.remove('open');
+        drawerBackdrop.classList.remove('open');
+      }
+
+      function expandSidebarAndFocusSearch() {
+        if (isDesktop()) {
+          sidebar.classList.remove('desktop-collapsed');
+        } else {
+          openMobileDrawer();
+        }
+        sidebarSearchWrap.classList.add('open');
+        setTimeout(() => sidebarSearchInput.focus(), 60);
+      }
+
+      function clearAllHistory() {
+        sessions = [];
+        currentSessionId = null;
+        searchKeyword = '';
+        sidebarSearchInput.value = '';
+        safeStorage.remove(STORAGE_KEY);
+        profileMenu.classList.remove('open');
+        renderChat();
+        showToast('历史对话已清空');
+      }
+
+      // Modal Events
       step1NoBtn.addEventListener('click', () => {
         if (pendingTask) {
           const session = sessions.find(s => s.id === pendingTask.sessionId);
@@ -1831,6 +2146,7 @@
         renderChat(assistantMsgId);
       });
 
+      // Composer & Toggle Events
       chatInput.addEventListener('input', autoResizeInput);
       chatInput.addEventListener('keydown', (e) => {
         if (e.key === 'Enter' && !e.shiftKey && !e.isComposing) {
@@ -1843,7 +2159,7 @@
       deepThinkBtn.addEventListener('click', () => {
         deepThinkEnabled = !deepThinkEnabled;
         deepThinkBtn.classList.toggle('active', deepThinkEnabled);
-        showToast(deepThinkEnabled ? '已开启深度思考（你将亲自深度思考）' : '已关闭深度思考');
+        showToast(deepThinkEnabled ? '已开启深度思考（待会儿由你亲自深度思考）' : '已关闭深度思考');
       });
 
       webSearchBtn.addEventListener('click', () => {
@@ -1852,31 +2168,12 @@
         showToast(webSearchEnabled ? '已开启智能搜索（搜索范围：你的大脑）' : '已关闭智能搜索');
       });
 
-      welcomePill.addEventListener('click', () => {
-        showToast('真的 0 元！毕竟全靠你自己回答');
+      attachBtn.addEventListener('click', () => {
+        showToast('免上传，反正待会儿也是你自己读完回答我');
       });
 
-      // Sidebar Toggle (Desktop collapse / Mobile drawer)
-      function openMobileDrawer() {
-        renderHistory();
-        sidebar.classList.add('open');
-        drawerBackdrop.classList.add('open');
-      }
-
-      function closeMobileDrawer() {
-        sidebar.classList.remove('open');
-        drawerBackdrop.classList.remove('open');
-      }
-
-      menuBtn.addEventListener('click', () => {
-        if (isDesktop()) {
-          sidebar.classList.toggle('desktop-collapsed');
-        } else {
-          openMobileDrawer();
-        }
-      });
-
-      closeDrawerBtn.addEventListener('click', () => {
+      // Sidebar & Floating Controls
+      collapseSidebarBtn.addEventListener('click', () => {
         if (isDesktop()) {
           sidebar.classList.add('desktop-collapsed');
         } else {
@@ -1884,33 +2181,65 @@
         }
       });
 
-      drawerBackdrop.addEventListener('click', closeMobileDrawer);
-
-      newChatBtn.addEventListener('click', () => {
-        currentSessionId = null;
-        if (!isDesktop()) closeMobileDrawer();
-        renderChat();
-        chatInput.focus();
+      expandSidebarBtn.addEventListener('click', () => {
+        if (isDesktop()) {
+          sidebar.classList.remove('desktop-collapsed');
+        } else {
+          openMobileDrawer();
+        }
       });
 
-      clearHistoryBtn.addEventListener('click', () => {
-        sessions = [];
-        currentSessionId = null;
-        safeStorage.remove(STORAGE_KEY);
-        renderChat();
-        showToast('历史对话已清空');
+      drawerBackdrop.addEventListener('click', closeMobileDrawer);
+
+      sidebarSearchBtn.addEventListener('click', () => {
+        const isOpen = sidebarSearchWrap.classList.toggle('open');
+        if (isOpen) {
+          sidebarSearchInput.focus();
+        } else {
+          searchKeyword = '';
+          sidebarSearchInput.value = '';
+          renderHistory();
+        }
+      });
+
+      floatingSearchBtn.addEventListener('click', expandSidebarAndFocusSearch);
+
+      sidebarSearchInput.addEventListener('input', () => {
+        searchKeyword = sidebarSearchInput.value.trim();
+        renderHistory();
+      });
+
+      newChatBtn.addEventListener('click', startNewChat);
+      floatingNewChatBtn.addEventListener('click', startNewChat);
+      sidebarBrand.addEventListener('click', startNewChat);
+      floatingBrand.addEventListener('click', startNewChat);
+
+      clearHistoryQuickBtn.addEventListener('click', clearAllHistory);
+      clearHistoryBtn.addEventListener('click', clearAllHistory);
+
+      profileBtn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        profileMenu.classList.toggle('open');
+      });
+
+      document.addEventListener('click', (e) => {
+        if (!profileMenu.contains(e.target) && !profileBtn.contains(e.target)) {
+          profileMenu.classList.remove('open');
+        }
+      });
+
+      shareSiteMenuBtn.addEventListener('click', () => {
+        profileMenu.classList.remove('open');
+        if (location.protocol.startsWith('http')) {
+          copyText(location.href, '已复制链接，快发给朋友一起体验');
+        } else {
+          showToast('直接把当前 HTML 文件发给好友即可');
+        }
       });
 
       shareBtn.addEventListener('click', () => {
         const session = getCurrentSession();
-        if (!session || session.messages.length === 0) {
-          if (location.protocol.startsWith('http')) {
-            copyText(location.href, '已复制网页链接，发给好友一起“免费使用”吧');
-          } else {
-            showToast('把当前 HTML 文件直接发给好友即可体验');
-          }
-          return;
-        }
+        if (!session || session.messages.length === 0) return;
         const transcript = session.messages
           .filter(m => m.role === 'user' || m.status === 'done')
           .map(m => (m.role === 'user' ? `我：${m.content}` : `DeepSeek（其实还是我）：${m.content}`))
